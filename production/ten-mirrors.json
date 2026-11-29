@@ -242,14 +242,24 @@
       "world_name": "the crystal field",
       "feeling": "Support",
       "ten_god": "正印",
-      "status": "todo",
+      "status": "made",
       "block": 1,
       "order": 9,
       "title": "Someone Left the Light On",
       "situation": "Being looked after",
       "dev_date": "2026-11-20",
       "post_date": "2026-12-10",
-      "notes": "in progress 29 Nov (run from 13:00 SGT; Flow balance 1,030 at start). K1 PASS (Flow item 'Character walking in sunny meadow', older of the two; library KEYFRAMES/TM002_K1.jpg): tired walk towards the camera, amber crystal + mossy hollow + pool lower right. K2 PASS (chained from K1, closer; Flow item also titled 'Character walking in sunny meadow', the newer one; library TM002_K2.jpg): eyes closed, small smile, back against the big amber crystal, brighter blue. Relatability: tired -> rest/comfort. V1_T1 approved 13:15 (i2v K1, 20 cr). Next: V2 i2v from K2 (use the tile menu 'Add to prompt' on the right tile; the picker search cannot tell the two apart)."
+      "notes": "V01 made 29 Nov: SS_TM_SOMEONE-LEFT-THE-LIGHT-ON_V01.mp4 (story 14.5 s + 4 s end card, 7.1 MB). One run, 42 credits, no retries (Flow balance 1,030 before). K1 PASS (tired walk towards the camera; amber-lit crystal, mossy hollow and pool in the lower-right foreground; world described in words), K2 PASS (chained from K1, closer: eyes closed, small smile, back to the big amber crystal, richer blue). V1_T1 PASS 0.3-7.4 (head low, tired; stops, lifts his head, eyes widen softly; his single plume swings from one side to the other behind him at ~3.5 s, always one tail). V2_T1 PASS 0.4-7.8 (settles, smile, ears and plume deepen to rich blue; the small floating bubbles turn navy, off-body). 6-frame dissolve (he reaches the hollow in the cut). Cover at 10.0 s. Flow items: K1 and K2 are both titled 'Character walking in sunny meadow' (older = K1), V1 'Season walking along path', V2 'Character breathing near crystal'. Review page files e1.mp4/e1-cover.jpg. Library EPISODES/TEN_MIRRORS/TM002 (Downloads still holds the four Flow downloads; no delete tool on the device bridge).",
+      "made_date": "2026-11-29",
+      "credits_used": 42,
+      "evening_entry": {
+        "type": "reel",
+        "video": "media/2026-12-10/evening-reel.mp4",
+        "cover": "media/2026-12-10/evening-cover.jpg",
+        "caption": "Someone left the light on 💛\n\nThis is the Support feeling: Yang Water in a Yin Metal world. You arrive empty, and someone has already thought of you.\n\nWho leaves the light on for you? Tag them 👇\n\nA Sky & Season short. Explore your free chart at skyandseason.com (link in bio).\n\n#skyandseason #innerconstellation #tenmirrors #support #grateful #animatedshort #chineseastrology #bazi #fiveelements #yinyang",
+        "series": "ten-mirrors",
+        "status": "review"
+      }
     },
     {
       "id": "TM049",

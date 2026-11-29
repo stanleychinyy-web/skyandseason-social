@@ -35,6 +35,7 @@ DIRECTION OF TRAVEL (13 Nov, L47): a character walks the way he faces. Put the g
 
 ## PROPS
 - Water drops stay ONE clear water droplet, never ice, crystal or gems (unless the plan says crystal).
+- Water forms with floating bubbles (29 Nov, L65): when a clip deepens the form's colour, add 'the small floating bubbles stay clear and pale blue, never dark'.
 
 ## CHECK THE AGENT'S REWRITE
 The Flow agent rewrites prompts. After each generation, read the item's prompt text in the media list; if it changed a guard (e.g. wrote "white mitten-like hand"), treat the output as suspect, QC extra carefully, and say "use my wording exactly" in the next request.
