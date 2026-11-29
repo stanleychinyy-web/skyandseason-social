@@ -214,7 +214,7 @@
       "world_name": "the sprout garden",
       "feeling": "Insight",
       "ten_god": "偏印",
-      "status": "made",
+      "status": "approved",
       "block": 1,
       "order": 8,
       "title": "Just Watching",
@@ -1280,5 +1280,5 @@
   "daily_credit_cap": 80,
   "post_time_sgt": "19:00 (evening slot), Tue/Thu/Sun",
   "statuses": "todo -> made (in repo, evening status review) -> approved -> posted; or changes. made-not-queued = finished video in the library, not yet in the repo/review page.",
-  "last_run_date": "2026-11-28"
+  "last_run_date": "2026-11-29"
 }
