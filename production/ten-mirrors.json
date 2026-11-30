@@ -271,14 +271,24 @@
       "world_name": "the open ocean",
       "feeling": "Speak-up",
       "ten_god": "傷官",
-      "status": "todo",
+      "status": "made",
       "block": 1,
       "order": 10,
       "title": "Said It",
       "situation": "Finally saying it",
       "dev_date": "2026-11-21",
       "post_date": "2026-12-13",
-      "notes": "30 Nov 14:00 SGT run: not started (0 credits). Two Chrome extensions are connected (Browser 1 / Browser 2) and none is selected for these runs, so the Flow tab cannot be opened without Stanley choosing one; Stanley notified once at 14:00. Later runs today: retry Chrome quietly; notify again only on the 22:59 run if still blocked."
+      "notes": "V01 made 30 Nov: SS_TM_SAID-IT_V01.mp4 (story 12.8 s + 4 s end card, 7.3 MB). One run, 60 credits (stills and edits free); Flow balance 1,030 -> 970. K1 'Character hovering over ocean rock' (edited version: cheeks puffed big, eyes squeezed, fists) PASS; K2 'Character calling above ocean rock' (chained from K1; edited version: mouth open calling, arms wide, ripple ring; same framing as K1) PASS. Restaged before spending: the white-gold light burst became a ring of sunlit ripples (no glow ball, L51); no glow build or head shake in V1 (face and fists only). V1_T1 FAIL (camera snap closer 0.5-1.0 s; eyes turned BLUE 2.75-4.5 s during a sideways glance). V1B_T1 PASS 2.0-7.9 (eyes shut, straining grimace). V2_T1 PASS 0.0-0.42 (the call, slowed 0.6x) and 1.75-7.9 (hands to mouth, lowers them, smile, drifts up). Hard cut V1B -> call (the burst happens in the cut) -> hard punch-in cut. Cover 8.6 s (hands over her mouth). Library EPISODES/TEN_MIRRORS/TM049 (Downloads still holds the five Flow downloads; no delete tool on the device bridge). Review page files e1.mp4/e1-cover.jpg.",
+      "made_date": "2026-11-30",
+      "credits_used": 60,
+      "evening_entry": {
+        "type": "reel",
+        "video": "media/2026-12-13/evening-reel.mp4",
+        "cover": "media/2026-12-13/evening-cover.jpg",
+        "caption": "Said it ✨\n\nThis is the Speak-up feeling: Yin Metal in a Yang Water world. Holding it in gets heavier each time. Saying it once, clearly, is lighter than swallowing it three times.\n\nWhat do you need to say this week?\n\nA Sky & Season short. Explore your free chart at skyandseason.com (link in bio).\n\n#skyandseason #innerconstellation #tenmirrors #speakup #honesty #animatedshort #chineseastrology #bazi #fiveelements #yinyang",
+        "series": "ten-mirrors",
+        "status": "review"
+      }
     },
     {
       "id": "TM003",
