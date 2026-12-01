@@ -243,7 +243,7 @@
       "world_name": "the crystal field",
       "feeling": "Support",
       "ten_god": "正印",
-      "status": "made",
+      "status": "approved",
       "block": 1,
       "order": 9,
       "title": "Someone Left the Light On",
@@ -278,9 +278,9 @@
       "situation": "Finally saying it",
       "dev_date": "2026-11-21",
       "post_date": "2026-12-13",
-      "notes": "Very bad redo [Stanley, review page 30 Nov, approval 'hold']. Redo in progress 1 Dec: restaging as a clearer everyday situation (V01 read as a static puffed face over a rock, then a slowed call and punch-in jump cuts; no one to say it to). PREVIOUS V01: V01 made 30 Nov: SS_TM_SAID-IT_V01.mp4 (story 12.8 s + 4 s end card, 7.3 MB). One run, 60 credits (stills and edits free); Flow balance 1,030 -> 970. K1 'Character hovering over ocean rock' (edited version: cheeks puffed big, eyes squeezed, fists) PASS; K2 'Character calling above ocean rock' (chained from K1; edited version: mouth open calling, arms wide, ripple ring; same framing as K1) PASS. Restaged before spending: the white-gold light burst became a ring of sunlit ripples (no glow ball, L51); no glow build or head shake in V1 (face and fists only). V1_T1 FAIL (camera snap closer 0.5-1.0 s; eyes turned BLUE 2.75-4.5 s during a sideways glance). V1B_T1 PASS 2.0-7.9 (eyes shut, straining grimace). V2_T1 PASS 0.0-0.42 (the call, slowed 0.6x) and 1.75-7.9 (hands to mouth, lowers them, smile, drifts up). Hard cut V1B -> call (the burst happens in the cut) -> hard punch-in cut. Cover 8.6 s (hands over her mouth). Library EPISODES/TEN_MIRRORS/TM049 (Downloads still holds the five Flow downloads; no delete tool on the device bridge). Review page files e1.mp4/e1-cover.jpg.",
+      "notes": "IN PROGRESS (redo V02 for Stanley's review-page note 30 Nov: 'Very bad redo'). DAILY CAP REACHED 1 Dec (80 cr, Flow 1,020 -> 940): make NO more Flow generations on 1 Dec; resume 2 Dec. RESTAGED STORY (same feeling, Speak-up / 'finally saying it', caption unchanged): V01 was a static puffed-cheek face over a rock, a slowed call and punch-in jump cuts, with no one to say it to. V02 = the message in a bottle: K1 she hugs a small glass bottle with a rolled note to her chest, worried, biting her lip (the message she has been too scared to send) -> the bottle is sent IN THE CUT -> K2 hands empty, eyes closed, relieved smile, the bottle floating away on the sea behind her. Relatability test: 'nervous' -> 'relieved / sent it' (PASS). Flow items (project Oct 11 - 20:03, agent session 'Sky Message in a Bottle'): K1 'Character holding message bottle' (three-quarter) PASS; K2 'Character floating above ocean w...' (chained from K1) PASS; K1B 'Sky holding message bottle' (same moment, FULL FRONT view, tall crest visible) PASS, made after V1 failed. V1R_T1 (from K1, breath-in + nod) FAIL: crest shrinks to a low tuft 3.0-4.7 s when she turns frontal, regrows at 5.0 (clean 0-2.9 only). V1R_T2 (from K1, 'same three-quarter angle, crest same size') FAIL: same crest shrink 3.8-5.0 s (clean 0-3.7, under 4 s). V2R_T1 (from K2) FAIL: crest stands up 1.0-1.5 s, shrinks 1.7-2.3 s, bottle fades out at 6.0 s (clean 2.4-5.9 only). V2R_T2 (from K2, head same angle, bottle stays visible) PASS 0.2-7.5 (crest steady, eyes lavender-purple, bottle visible to the end). NEXT (2 Dec, ~20 cr): V1 from K1B (front view, so Veo has no turn to make) with the V1R_T2 motion wording (look down at the bottle, hug it tighter, lift eyes to camera, nervous swallow, small brave nod; head stays front-facing, crest same size). If it passes (>= 4 s clean), assemble: V1 best ~6 s -> 6-frame dissolve (bottle sent in the cut) -> V2R_T2 0.2-7.5, end card V2 4 s, music source/music_tm049_v02.py (python3 music_tm049_v02.py music.wav <story> <cut time>; then loudnorm, L63). Save SS_TM_SAID-IT_V02.mp4; review files e2.mp4 / e2-cover.jpg; approval back to 'review'. Library EPISODES/TEN_MIRRORS/TM049: KEYFRAMES/TM049_R_K1, R_K2, R_K1B; TAKES/TM049_V1R_T1, V1R_T2, V2R_T1, V2R_T2; qc/ strips. Downloads still holds today's Flow downloads (no delete tool on the device bridge). PREVIOUS V01: V01 made 30 Nov: SS_TM_SAID-IT_V01.mp4 (story 12.8 s + 4 s end card, 7.3 MB). One run, 60 credits (stills and edits free); Flow balance 1,030 -> 970. K1 'Character hovering over ocean rock' (edited version: cheeks puffed big, eyes squeezed, fists) PASS; K2 'Character calling above ocean rock' (chained from K1; edited version: mouth open calling, arms wide, ripple ring; same framing as K1) PASS. Restaged before spending: the white-gold light burst became a ring of sunlit ripples (no glow ball, L51); no glow build or head shake in V1 (face and fists only). V1_T1 FAIL (camera snap closer 0.5-1.0 s; eyes turned BLUE 2.75-4.5 s during a sideways glance). V1B_T1 PASS 2.0-7.9 (eyes shut, straining grimace). V2_T1 PASS 0.0-0.42 (the call, slowed 0.6x) and 1.75-7.9 (hands to mouth, lowers them, smile, drifts up). Hard cut V1B -> call (the burst happens in the cut) -> hard punch-in cut. Cover 8.6 s (hands over her mouth). Library EPISODES/TEN_MIRRORS/TM049 (Downloads still holds the five Flow downloads; no delete tool on the device bridge). Review page files e1.mp4/e1-cover.jpg.",
       "made_date": "2026-11-30",
-      "credits_used": 60,
+      "credits_used": 140,
       "evening_entry": {
         "type": "reel",
         "video": "media/2026-12-13/evening-reel.mp4",
@@ -288,6 +288,14 @@
         "caption": "Said it ✨\n\nThis is the Speak-up feeling: Yin Metal in a Yang Water world. Holding it in gets heavier each time. Saying it once, clearly, is lighter than swallowing it three times.\n\nWhat do you need to say this week?\n\nA Sky & Season short. Explore your free chart at skyandseason.com (link in bio).\n\n#skyandseason #innerconstellation #tenmirrors #speakup #honesty #animatedshort #chineseastrology #bazi #fiveelements #yinyang",
         "series": "ten-mirrors",
         "status": "review"
+      },
+      "redo": {
+        "requested": "2026-11-30 review page (approval 'hold', note 'Very bad redo')",
+        "version": "V02",
+        "started": "2026-12-01",
+        "credits_by_date": {
+          "2026-12-01": 80
+        }
       }
     },
     {
@@ -1292,5 +1300,8 @@
   "daily_credit_cap": 80,
   "post_time_sgt": "19:00 (evening slot), Tue/Thu/Sun",
   "statuses": "todo -> made (in repo, evening status review) -> approved -> posted; or changes. made-not-queued = finished video in the library, not yet in the repo/review page.",
-  "last_run_date": "2026-11-30"
+  "last_run_date": "2026-12-01",
+  "daily_spend": {
+    "2026-12-01": 80
+  }
 }
