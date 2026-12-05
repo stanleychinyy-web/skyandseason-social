@@ -1,6 +1,21 @@
 {
   "date": "2026-12-13",
   "status": "approved",
+  "stories": [
+    "media/2026-12-13/story1.jpg",
+    "media/2026-12-13/story2.jpg",
+    "media/2026-12-13/story3.jpg",
+    "media/2026-12-13/story4.jpg",
+    "media/2026-12-13/story-lines1.jpg",
+    "media/2026-12-13/story-lines2.jpg"
+  ],
+  "morning": {
+    "type": "reel",
+    "video": "media/2026-12-13/reel.mp4",
+    "cover": "media/2026-12-13/cover.jpg",
+    "caption": "Born in a Rabbit year? Today is a Rooster day, so go easy. Drop your animal below 👇\n\nEvery day has an animal, and it meets the animal of the year you were born. Rooster and Rabbit sit opposite, so today asks Rabbit people for patience; Ox, Snake and Dragon get along with the Rooster and have an easy day; Dog feels a little friction. Born in January or early February? Use the animal before yours.\n\nYour animal is your Season. Your element is your Sky. Find both free at the link in bio.\n\nWhich group are you in today? Comment your animal.\n\n#skyandseason #innerconstellation #chinesezodiac #chineseastrology #zodiac #yearoftherabbit #yearoftherooster #fengshui #lunarcalendar #selfdiscovery",
+    "series": "season-today"
+  },
   "evening": {
     "type": "reel",
     "video": "media/2026-12-13/evening-reel.mp4",

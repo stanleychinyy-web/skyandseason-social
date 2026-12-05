@@ -92,7 +92,8 @@
    "Goat"
   ],
   "el": "Earth",
-  "used": false
+  "used": true,
+  "spec": "animal-goat.json"
  },
  {
   "date": "2026-12-11",
@@ -105,7 +106,8 @@
    "Rat"
   ],
   "el": "Water",
-  "used": false
+  "used": true,
+  "spec": "animal-rat.json"
  },
  {
   "date": "2026-12-12",
@@ -118,7 +120,8 @@
    "Dog"
   ],
   "el": "Earth",
-  "used": false
+  "used": true,
+  "spec": "animal-dog.json"
  },
  {
   "date": "2026-12-14",
@@ -128,7 +131,8 @@
   "hook": "The last Ding Wei year was 1967.",
   "angle": "Singapore issued its first own currency notes (12 Jun 1967); ASEAN founded (8 Aug 1967). Building foundations. No predictions.",
   "fig": "Yang Earth",
-  "used": false
+  "used": true,
+  "spec": "last-ding-wei-1967.json"
  },
  {
   "date": "2026-12-16",

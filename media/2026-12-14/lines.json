@@ -1,0 +1,52 @@
+[
+ {
+  "element": "Yang Wood",
+  "type": "Insight",
+  "line": "A smart thought arrives early today. Note it before the first meeting."
+ },
+ {
+  "element": "Yin Wood",
+  "type": "Support",
+  "line": "Monday comes with backup today. Ask for help on the tricky bit."
+ },
+ {
+  "element": "Yang Fire",
+  "type": "Pressure",
+  "line": "Monday runs hot for you. Cool down with one task at a time."
+ },
+ {
+  "element": "Yin Fire",
+  "type": "Recognition",
+  "line": "Your quiet work gets seen today. Share the result in one clear line."
+ },
+ {
+  "element": "Yang Earth",
+  "type": "Opportunity",
+  "line": "A new door opens today. Raise your hand for the project nobody's claimed."
+ },
+ {
+  "element": "Yin Earth",
+  "type": "Steady-money",
+  "line": "Careful money suits you today. Check the card bill before the holiday spend."
+ },
+ {
+  "element": "Yang Metal",
+  "type": "Joy",
+  "line": "You're in a good mood today. Spread it; bring kuih for the team."
+ },
+ {
+  "element": "Yin Metal",
+  "type": "Speak-up",
+  "line": "Your words are sharp today. Use them to fix the problem, not the person."
+ },
+ {
+  "element": "Yang Water",
+  "type": "Friend",
+  "line": "Your team flows well today. Start the week with a quick, fun huddle."
+ },
+ {
+  "element": "Yin Water",
+  "type": "Rival",
+  "line": "Someone moves faster today. Let them lead; you make sure it's done right."
+ }
+]

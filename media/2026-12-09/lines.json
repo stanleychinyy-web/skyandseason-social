@@ -1,0 +1,52 @@
+[
+ {
+  "element": "Yang Wood",
+  "type": "Speak-up",
+  "line": "Your words have bite today. Say the useful half; keep the clever half."
+ },
+ {
+  "element": "Yin Wood",
+  "type": "Joy",
+  "line": "Wednesday feels light for you. Take the long lunch and the good dessert."
+ },
+ {
+  "element": "Yang Fire",
+  "type": "Rival",
+  "line": "Someone else wants the spotlight today. Share the stage; it's big enough."
+ },
+ {
+  "element": "Yin Fire",
+  "type": "Friend",
+  "line": "Your kind of people are near today. Message the friend who gets your jokes."
+ },
+ {
+  "element": "Yang Earth",
+  "type": "Support",
+  "line": "Someone has your back today. Let them help carry the midweek load."
+ },
+ {
+  "element": "Yin Earth",
+  "type": "Insight",
+  "line": "A quiet hunch gets clearer today. Trust it, then check one fact."
+ },
+ {
+  "element": "Yang Metal",
+  "type": "Recognition",
+  "line": "Your steady work is seen today. Update your boss before they ask."
+ },
+ {
+  "element": "Yin Metal",
+  "type": "Pressure",
+  "line": "Midweek squeezes a little today. Say no to one extra meeting."
+ },
+ {
+  "element": "Yang Water",
+  "type": "Steady-money",
+  "line": "Sensible money suits you today. Check the bills before the year-end treats."
+ },
+ {
+  "element": "Yin Water",
+  "type": "Opportunity",
+  "line": "A lucky opening shows up today. Click the invite you nearly ignored."
+ }
+]
