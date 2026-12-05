@@ -29,7 +29,7 @@ Format v6 (from 18 Nov 2026; Stanley agreed the growth plan on 11 Nov): shorter 
   python3 tools/reels/reel5.py y27 tools/y2027/<slug>.json <date>        -> media/<date>/series-reel.mp4 + series-cover.jpg
       hook, 2-5 cards, then the three-step "your 2027 mark" close that sends people to the site
 """
-import json, sys, os, subprocess, tempfile, shutil, datetime, math, random, glob
+import json, re, sys, os, subprocess, tempfile, shutil, datetime, math, random, glob
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 HERE = os.path.dirname(os.path.abspath(__file__)); NM = HERE + '/node_modules'
 ROOT = os.path.abspath(os.path.join(HERE, '..', '..')); ASSETS = os.path.join(ROOT, 'tools', 'assets')
@@ -234,9 +234,23 @@ class Duo(Designed):
 
 
 # ---------- engine ----------
+MOODS = ('bright', 'calm', 'warm', 'playful', 'dreamy', 'festive')
+MOOD_START = datetime.date(2026, 12, 16)
+MOOD_PIN = {'2026-12-19': 'playful'}   # hook-pair test 18/19 Dec: same audio mood on both, so only the hook differs   # Stanley 5 Dec 2026: rotate six moods from 16 Dec (pilot week 9-15 Dec keeps the original tune)
+
+def pick_mood(out):
+    if os.environ.get('REEL_MOOD'): return os.environ['REEL_MOOD']
+    m = re.search(r'(\d{4})-(\d{2})-(\d{2})', out)
+    if not m: return 'bright'
+    d = datetime.date(*map(int, m.groups()))
+    if d < MOOD_START: return 'bright'
+    if d.isoformat() in MOOD_PIN: return MOOD_PIN[d.isoformat()]
+    slot = 1 if 'series' in os.path.basename(out) else 0   # evening reels sit one mood ahead of morning ones on the same day
+    return MOODS[((d - MOOD_START).days + slot) % len(MOODS)]
+
 def encode(frames, total, out):
     music = f'{frames}/tune.m4a'
-    subprocess.run([sys.executable, f'{HERE}/music.py', music, '2', 'a', str(int(math.ceil(total / BAR)))], check=True)
+    subprocess.run([sys.executable, f'{HERE}/music.py', music, '2', 'a', str(int(math.ceil(total / BAR))), pick_mood(out)], check=True)
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', str(FPS), '-i', f'{frames}/%05d.jpg', '-i', music, '-map', '0:v', '-map', '1:a', '-shortest',
                     '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '21', '-r', str(FPS), '-c:a', 'aac', '-b:a', '160k', '-ar', '48000', '-movflags', '+faststart', out], check=True)
 
