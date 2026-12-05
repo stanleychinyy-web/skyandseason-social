@@ -139,7 +139,7 @@
       "dev_date": "2026-11-16",
       "post_date": "2026-12-01",
       "credits_used": 103,
-      "notes": "V01 made 20 Nov: SS_TM_FOR-NO-REASON_V01.mp4 (story 15.5 s + 4 s end card, 6.3 MB). Day 1 (19 Nov, 63 cr): K1 -> K1B (Bing crystal) PASS, K2 PASS; V1_T1 FAIL, V1B_T1 PASS 0.2-5.0, V2_T1 PASS 3.4-7.9 (L55). Day 2 (20 Nov, 40 cr): K1G = V1B frame ~5.0 s; V1C_T1 FAIL after 1.4 s (flames on both ear tips); V1D_T1 PASS 0.04-6.2 (ears described as 'soft matte parrot-like feathers', no 'phoenix'/'fire' naming, L56). RESTAGED V1 end: the giggle with hands on cheeks is its own continuous shot (hard cut from V1B at 5.0 s) instead of happening inside V1. Edit: V1B 0.2-5.0 -> hard cut V1D 0.04-6.2 -> dissolve V2_T1 3.4-7.9. Cover at 7.0 s. Music: plucked nylon guitar + whistle + glockenspiel. Library EPISODES/TEN_MIRRORS/TM056 (TAKES, KEYFRAMES, qc, source).",
+      "notes": "NOT POSTED (guard 5 Dec): post date 2026-12-01 passed but nothing posted: the Instagram token has been invalid since about 30 Nov (OAuthException 190 'session has been invalidated') and schedule/2026-12-01.json had also lost its evening entry (overwritten by a batch build). Stanley told 5 Dec. Re-slot to a new Tue/Thu/Sun date once posting works. | V01 made 20 Nov: SS_TM_FOR-NO-REASON_V01.mp4 (story 15.5 s + 4 s end card, 6.3 MB). Day 1 (19 Nov, 63 cr): K1 -> K1B (Bing crystal) PASS, K2 PASS; V1_T1 FAIL, V1B_T1 PASS 0.2-5.0, V2_T1 PASS 3.4-7.9 (L55). Day 2 (20 Nov, 40 cr): K1G = V1B frame ~5.0 s; V1C_T1 FAIL after 1.4 s (flames on both ear tips); V1D_T1 PASS 0.04-6.2 (ears described as 'soft matte parrot-like feathers', no 'phoenix'/'fire' naming, L56). RESTAGED V1 end: the giggle with hands on cheeks is its own continuous shot (hard cut from V1B at 5.0 s) instead of happening inside V1. Edit: V1B 0.2-5.0 -> hard cut V1D 0.04-6.2 -> dissolve V2_T1 3.4-7.9. Cover at 7.0 s. Music: plucked nylon guitar + whistle + glockenspiel. Library EPISODES/TEN_MIRRORS/TM056 (TAKES, KEYFRAMES, qc, source).",
       "made_date": "2026-11-20",
       "evening_entry": {
         "type": "reel",
@@ -162,7 +162,7 @@
       "status": "approved",
       "made_date": "2026-11-18",
       "credits_used": 63,
-      "notes": "V01 sample made 7 Nov (63 credits). V1_T1 only 0.2-3.4 usable (ears lift + crest spike after 3.6 s); V2_T1 and V3_T1 pass. 22.6 s, 5.9 MB. Library: EPISODES/TEN_MIRRORS/TM001. Waiting for Stanley; nothing scheduled. | 11 Nov: Stanley approved block one; use as made with the block-one caption; queue for review on 17 Nov (post 3 Dec). | 18 Nov: queued for review as made (V01 from 7 Nov, 22.6 s, no new credits); credits_used stays 63. Repo media/2026-12-03, cover at 9.0 s (rain cloud greening the grass). Library file kept as SS_YIN-WATER-IN-THE-SUNLIT-PLAINS_V01.mp4.",
+      "notes": "NOT POSTED (guard 5 Dec): post date 2026-12-03 passed but nothing posted: the Instagram token has been invalid since about 30 Nov (OAuthException 190 'session has been invalidated') and schedule/2026-12-03.json had also lost its evening entry (overwritten by a batch build). Stanley told 5 Dec. Re-slot to a new Tue/Thu/Sun date once posting works. | V01 sample made 7 Nov (63 credits). V1_T1 only 0.2-3.4 usable (ears lift + crest spike after 3.6 s); V2_T1 and V3_T1 pass. 22.6 s, 5.9 MB. Library: EPISODES/TEN_MIRRORS/TM001. Waiting for Stanley; nothing scheduled. | 11 Nov: Stanley approved block one; use as made with the block-one caption; queue for review on 17 Nov (post 3 Dec). | 18 Nov: queued for review as made (V01 from 7 Nov, 22.6 s, no new credits); credits_used stays 63. Repo media/2026-12-03, cover at 9.0 s (rain cloud greening the grass). Library file kept as SS_YIN-WATER-IN-THE-SUNLIT-PLAINS_V01.mp4.",
       "block": 1,
       "order": 6,
       "title": "It Adds Up",
@@ -1302,7 +1302,7 @@
   "daily_credit_cap": 80,
   "post_time_sgt": "19:00 (evening slot), Tue/Thu/Sun",
   "statuses": "todo -> made (in repo, evening status review) -> approved -> posted; or changes. made-not-queued = finished video in the library, not yet in the repo/review page.",
-  "last_run_date": "2026-12-01",
+  "last_run_date": "2026-12-05",
   "daily_spend": {
     "2026-12-01": 80
   }
