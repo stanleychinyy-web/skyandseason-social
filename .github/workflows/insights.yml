@@ -1,0 +1,24 @@
+name: Growth report (read-only Instagram insights)
+on:
+  schedule:
+    - cron: "41 22 * * 6"   # Sundays 06:41 SGT, before the weekly growth huddle
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "How many days of posts to include"
+        required: false
+        default: "28"
+permissions:
+  contents: write
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/insights.py
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          DAYS: ${{ inputs.days || '28' }}
+      - run: |
+          git config user.name "Daily Reflection bot"; git config user.email "actions@users.noreply.github.com"
+          git add diagnostics/insights; git commit -m "Growth report" && (git push || (git pull --rebase -q origin main && git push))
