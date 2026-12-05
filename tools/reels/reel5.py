@@ -55,6 +55,10 @@ PART = {'Wood': (90, 170, 80), 'Fire': (255, 150, 60), 'Earth': (190, 140, 80), 
 
 
 def F(s, w=700): return ImageFont.truetype(f'{NM}/@fontsource/fredoka/files/fredoka-latin-{w}-normal.woff', s)
+def SERIF(s, w=600): return ImageFont.truetype(f'{NM}/@fontsource/newsreader/files/newsreader-latin-{w}-normal.woff', s)
+# Card template B "Ivory and Gold" (Lantern's theme refresh; Stanley approved 5 Dec 2026): from 16 Dec, designed 2027 cards
+IVORY = (248, 242, 229); GOLD_DEEP = (176, 132, 46); INDIGO = (40, 36, 92)
+CARD_B_START = datetime.date(2026, 12, 16)
 def ease(t): t = max(0.0, min(1.0, t)); return 1 - (1 - t) ** 3
 def eb(t):
     t = max(0.0, min(1.0, t)); c = 1.70158; return 1 + (c + 1) * (t - 1) ** 3 + c * (t - 1) ** 2
@@ -76,24 +80,26 @@ def fit(d, txt, size, maxw, lines, w=700, floor=48):
     return F(size, w)
 
 _WC = {}
-def word_img(wd, f, fill):
-    k = (wd, f.size, f.path, fill)
+def word_img(wd, f, fill, shadow=True):
+    k = (wd, f.size, f.path, fill, shadow)
     if k not in _WC:
         tw = int(ImageDraw.Draw(Image.new('L', (1, 1))).textlength(wd, font=f)) + 40
         tmp = Image.new('RGBA', (tw, int(f.size * 1.4)), (0, 0, 0, 0))
-        sh = Image.new('RGBA', tmp.size, (0, 0, 0, 0)); ImageDraw.Draw(sh).text((3, 5), wd, font=f, fill=(10, 6, 30, 170))
-        tmp.alpha_composite(sh.filter(ImageFilter.GaussianBlur(5))); ImageDraw.Draw(tmp).text((0, 0), wd, font=f, fill=fill)
+        if shadow:
+            sh = Image.new('RGBA', tmp.size, (0, 0, 0, 0)); ImageDraw.Draw(sh).text((3, 5), wd, font=f, fill=(10, 6, 30, 170))
+            tmp.alpha_composite(sh.filter(ImageFilter.GaussianBlur(5)))
+        ImageDraw.Draw(tmp).text((0, 0), wd, font=f, fill=fill)
         _WC[k] = tmp
     return _WC[k]
 
-def pop(im, x, y, txt, f, fill, t, per=0.08, start=0.0, lead=1.05, maxw=W - 140):
+def pop(im, x, y, txt, f, fill, t, per=0.08, start=0.0, lead=1.05, maxw=W - 140, shadow=True):
     d = ImageDraw.Draw(im); k = 0
     for line in wrap(d, txt, f, maxw):
         cx = x
         for wd in line.split():
             tw = d.textlength(wd + ' ', font=f); lt = t - start - k * per
             if lt > 0:
-                s = eb(lt / 0.22); tmp = word_img(wd, f, fill)
+                s = eb(lt / 0.22); tmp = word_img(wd, f, fill, shadow)
                 if abs(s - 1) < 0.01: im.alpha_composite(tmp, (int(cx), int(y)))
                 else:
                     sw, shh = max(1, int(tmp.width * s)), max(1, int(tmp.height * s)); sc = tmp.resize((sw, shh))
@@ -102,8 +108,8 @@ def pop(im, x, y, txt, f, fill, t, per=0.08, start=0.0, lead=1.05, maxw=W - 140)
         y += int(f.size * lead)
     return y
 
-def shadow_text(im, xy, txt, f, fill):
-    im.alpha_composite(word_img(txt, f, fill), (int(xy[0]), int(xy[1])))
+def shadow_text(im, xy, txt, f, fill, shadow=True):
+    im.alpha_composite(word_img(txt, f, fill, shadow), (int(xy[0]), int(xy[1])))
 
 def pill(d, x, y, txt, f, bgc, fg, h=88):
     tw = d.textlength(txt, font=f); d.rounded_rectangle([x, y, x + tw + 80, y + h], h // 2, fill=bgc)
@@ -217,6 +223,39 @@ def rows_panel(im, y, rows, t, start, accent=None):
 DEEP = {'Wood': (45, 120, 75), 'Fire': (196, 71, 47), 'Earth': (150, 105, 30), 'Metal': (95, 98, 125), 'Water': (46, 90, 135)}
 ELS = ['Wood', 'Fire', 'Earth', 'Metal', 'Water']
 
+class Ivory:
+    """Card template B, Ivory and Gold: warm ivory paper, fine gold hairline frame, a thin gold ring behind a small figure,
+    a faint wash of the element colour along the bottom. Calm and premium; text on it is ink, not white."""
+    light = True
+    def __init__(self, el, seed, figs):
+        rnd = random.Random(str(seed) + 'ivory'); self.el = el
+        base = Image.new('RGBA', (W, H), IVORY + (255,)); d = ImageDraw.Draw(base)
+        noise = Image.effect_noise((W // 4, H // 4), 10).resize((W, H)).convert('L')
+        base = Image.composite(Image.new('RGBA', (W, H), (240, 232, 214, 255)), base, noise.point(lambda v: 40 if v > 140 else 0))
+        wash = Image.new('RGBA', (W, H), (0, 0, 0, 0)); wd = ImageDraw.Draw(wash); col = DEEP[el]
+        for y in range(H - 520, H, 4): wd.rectangle([0, y, W, y + 4], fill=col + (int(46 * ((y - (H - 520)) / 520) ** 1.6),))
+        base.alpha_composite(wash)
+        d = ImageDraw.Draw(base)
+        d.rectangle([44, 44, W - 44, H - 44], outline=GOLD_DEEP + (230,), width=3)
+        d.rectangle([58, 58, W - 58, H - 58], outline=GOLD_DEEP + (120,), width=1)
+        self.cx = W // 2 + rnd.choice([-40, 0, 40]); self.cy = 1000
+        r = 330; d.ellipse([self.cx - r, self.cy - r, self.cx + r, self.cy + r], outline=GOLD_DEEP + (200,), width=3)
+        r2 = 352; d.arc([self.cx - r2, self.cy - r2, self.cx + r2, self.cy + r2], rnd.randint(200, 250), rnd.randint(320, 360), fill=GOLD_DEEP + (140,), width=2)
+        self.base = base
+        self.figs = []
+        for f in figs:   # small figures: about a third of the frame height at most
+            k = min(560 / f.height, (560 if len(figs) == 1 else 380) / f.width); self.figs.append(f.resize((int(f.width * k), int(f.height * k)), Image.LANCZOS))
+        sh = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ImageDraw.Draw(sh).ellipse([self.cx - 230, self.cy + 250, self.cx + 230, self.cy + 300], fill=(60, 45, 20, 70))
+        self.base.alpha_composite(sh.filter(ImageFilter.GaussianBlur(14)))
+    def frame(self, t):
+        im = self.base.copy(); n = len(self.figs); gap = 40
+        tw = sum(f.width for f in self.figs) + gap * (n - 1); x = self.cx - tw / 2
+        for i, f in enumerate(self.figs):
+            bob = 12 * math.sin(t * 1.8 + i * 2.1)
+            im.alpha_composite(f, (int(x), int(self.cy + 240 - f.height + bob))); x += f.width + gap
+        return im
+
+
 class Duo(Designed):
     """Designed card for one element family: Season's Yang form (left) and Sky's Yin form (right), bobbing out of step."""
     def __init__(self, el, seed):
@@ -273,12 +312,23 @@ def render(hook, cards, close, out_video, out_cover, card_len=CARD):
             im = scene_bg(c['img'], lt / card_len) if c.get('img') else c['designed'].frame(lt + i)
             d = ImageDraw.Draw(im)
             if c.get('overlay'): c['overlay'](im, lt)
-            shadow_text(im, (70, 110), c['kicker'], F(42, 700), c.get('kicker_fill', c.get('accent', GOLD)))
-            tl = c.get('title_lines', 1)
-            ty = pop(im, 70, 165, c['title'], fit(d, c['title'], 132, W - 140, tl, floor=90 if tl == 1 else 84), WHITE, lt, per=0.12)
-            wy = 320 if tl == 1 else max(320, ty + 26)
-            if lt > 0.25 and c.get('who'): shadow_text(im, (74, wy), c['who'], fit(d, c['who'], 46, W - 150, 1, w=500, floor=30), WARM)
-            if lt > 0.4 and c.get('pill'): pill(ImageDraw.Draw(im), 70, wy + 75, c['pill'], F(42, 700), c.get('accent', GOLD), INK)
+            lite = not c.get('img') and getattr(c.get('designed'), 'light', False)
+            if lite:   # card template B: ink and gold on ivory, serif title, no drop shadows
+                shadow_text(im, (100, 120), c['kicker'], F(40, 600), GOLD_DEEP, False)
+                tl = c.get('title_lines', 1); tf = SERIF(150 if tl == 1 else 112, 600)
+                while tf.size > 84 and len(wrap(d, c['title'], tf, W - 200)) > tl: tf = SERIF(tf.size - 6, 600)
+                ty = pop(im, 96, 170, c['title'], tf, INDIGO, lt, per=0.12, maxw=W - 200, shadow=False)
+                wy = max(360, ty + 20)
+                d.line([100, wy - 6, 300, wy - 6], fill=GOLD_DEEP, width=3)
+                if lt > 0.25 and c.get('who'): shadow_text(im, (100, wy + 14), c['who'], fit(d, c['who'], 44, W - 200, 1, w=500, floor=30), MUTED, False)
+                wy += 20
+            else:
+                shadow_text(im, (70, 110), c['kicker'], F(42, 700), c.get('kicker_fill', c.get('accent', GOLD)))
+                tl = c.get('title_lines', 1)
+                ty = pop(im, 70, 165, c['title'], fit(d, c['title'], 132, W - 140, tl, floor=90 if tl == 1 else 84), WHITE, lt, per=0.12)
+                wy = 320 if tl == 1 else max(320, ty + 26)
+                if lt > 0.25 and c.get('who'): shadow_text(im, (74, wy), c['who'], fit(d, c['who'], 46, W - 150, 1, w=500, floor=30), WARM)
+            if lt > 0.4 and c.get('pill'): pill(ImageDraw.Draw(im), 100 if lite else 70, wy + 75, c['pill'], F(42, 700), c.get('accent', GOLD), INK)
             if c.get('rows'): rows_panel(im, 1300, c['rows'], lt, 0.5, accent=c.get('accent_deep'))
             else: card_panel(im, 1330, c['head'], c.get('body', ''), lt, 0.5, accent=c.get('accent'))
         else:
@@ -554,7 +604,12 @@ def animal_tile(nm, size=720):
     """A zodiac animal portrait from the library tools/assets/animals/<name>.png (cut from a ChatGPT grid), white-framed."""
     t = Image.open(f'{ASSETS}/animals/{nm.lower()}.png').convert('RGBA'); return t.resize((size, int(t.height * size / t.width)), Image.LANCZOS)
 
-def y27_designed(c, seed):
+def y27_designed(c, seed, ivory=False):
+    if ivory:
+        if c.get('animal'): return Ivory(c.get('el', 'Earth'), seed, [animal_tile(c['animal'])])
+        if c.get('form'):
+            si = {name(i): i for i in range(10)}[c['form']]; return Ivory(STEMS[si][1], seed, [form(STEM_SLUG[si])])
+        el = c.get('el', 'Fire'); k = ELS.index(el); return Ivory(el, seed, [form(STEM_SLUG[2 * k]), form(STEM_SLUG[2 * k + 1])])
     if c.get('animal'): return Designed(None, seed, el=c.get('el', 'Earth'), fig=animal_tile(c['animal']))
     if c.get('form'):
         si = {name(i): i for i in range(10)}[c['form']]; return Designed(si, seed)
@@ -572,7 +627,7 @@ def y27(spec_path, date):
         if d['accent'] is None: d.pop('accent')
         img = art(A, f'{i + 1:02d}-')
         if img: d['img'] = img
-        else: d['designed'] = y27_designed(c, f'{date}-y{i}')
+        else: d['designed'] = y27_designed(c, f'{date}-y{i}', ivory=os.environ.get('CARD_B', '') == '1' or (os.environ.get('CARD_B', '') != '0' and datetime.date.fromisoformat(date) >= CARD_B_START))
         cards.append(d)
     first = art(A, 'hook')
     if not first: print(f'WARNING: no SCENE image in {A}/hook.png; designed hook (fallback)')
