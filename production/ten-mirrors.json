@@ -131,20 +131,20 @@
       "world_name": "the mountain pass",
       "feeling": "Joy",
       "ten_god": "食神",
-      "status": "approved",
+      "status": "made",
       "block": 1,
       "order": 5,
       "title": "For No Reason",
       "situation": "Doing it just for fun",
       "dev_date": "2026-11-16",
-      "post_date": "2026-12-01",
+      "post_date": "2026-12-15",
       "credits_used": 103,
-      "notes": "NOT POSTED (guard 5 Dec): post date 2026-12-01 passed but nothing posted: the Instagram token has been invalid since about 30 Nov (OAuthException 190 'session has been invalidated') and schedule/2026-12-01.json had also lost its evening entry (overwritten by a batch build). Stanley told 5 Dec. Re-slot to a new Tue/Thu/Sun date once posting works. | V01 made 20 Nov: SS_TM_FOR-NO-REASON_V01.mp4 (story 15.5 s + 4 s end card, 6.3 MB). Day 1 (19 Nov, 63 cr): K1 -> K1B (Bing crystal) PASS, K2 PASS; V1_T1 FAIL, V1B_T1 PASS 0.2-5.0, V2_T1 PASS 3.4-7.9 (L55). Day 2 (20 Nov, 40 cr): K1G = V1B frame ~5.0 s; V1C_T1 FAIL after 1.4 s (flames on both ear tips); V1D_T1 PASS 0.04-6.2 (ears described as 'soft matte parrot-like feathers', no 'phoenix'/'fire' naming, L56). RESTAGED V1 end: the giggle with hands on cheeks is its own continuous shot (hard cut from V1B at 5.0 s) instead of happening inside V1. Edit: V1B 0.2-5.0 -> hard cut V1D 0.04-6.2 -> dissolve V2_T1 3.4-7.9. Cover at 7.0 s. Music: plucked nylon guitar + whistle + glockenspiel. Library EPISODES/TEN_MIRRORS/TM056 (TAKES, KEYFRAMES, qc, source).",
+      "notes": "RE-SLOTTED 6 Dec (guard): missed 2026-12-01 while the Instagram token was invalid; posting works again (5 and 6 Dec posted). New post date 2026-12-15 19:00 SGT (Tuesday/Thursday slot was free). Repo media/2026-12-15 + schedule evening status review; review page doc 2026-12-15 evening approval \"review\" (e1.mp4/e1-cover.jpg copied from 2026-12-01) - Stanley must press Approve reel again for the new date. Old 2026-12-01 entries left in place (past date, never posted). | NOT POSTED (guard 5 Dec): post date 2026-12-01 passed but nothing posted: the Instagram token has been invalid since about 30 Nov (OAuthException 190 'session has been invalidated') and schedule/2026-12-01.json had also lost its evening entry (overwritten by a batch build). Stanley told 5 Dec. Re-slot to a new Tue/Thu/Sun date once posting works. | V01 made 20 Nov: SS_TM_FOR-NO-REASON_V01.mp4 (story 15.5 s + 4 s end card, 6.3 MB). Day 1 (19 Nov, 63 cr): K1 -> K1B (Bing crystal) PASS, K2 PASS; V1_T1 FAIL, V1B_T1 PASS 0.2-5.0, V2_T1 PASS 3.4-7.9 (L55). Day 2 (20 Nov, 40 cr): K1G = V1B frame ~5.0 s; V1C_T1 FAIL after 1.4 s (flames on both ear tips); V1D_T1 PASS 0.04-6.2 (ears described as 'soft matte parrot-like feathers', no 'phoenix'/'fire' naming, L56). RESTAGED V1 end: the giggle with hands on cheeks is its own continuous shot (hard cut from V1B at 5.0 s) instead of happening inside V1. Edit: V1B 0.2-5.0 -> hard cut V1D 0.04-6.2 -> dissolve V2_T1 3.4-7.9. Cover at 7.0 s. Music: plucked nylon guitar + whistle + glockenspiel. Library EPISODES/TEN_MIRRORS/TM056 (TAKES, KEYFRAMES, qc, source).",
       "made_date": "2026-11-20",
       "evening_entry": {
         "type": "reel",
-        "video": "media/2026-12-01/evening-reel.mp4",
-        "cover": "media/2026-12-01/evening-cover.jpg",
+        "video": "media/2026-12-15/evening-reel.mp4",
+        "cover": "media/2026-12-15/evening-cover.jpg",
         "caption": "The thing you do for no reason ☀️\n\nThis is the Joy feeling: Yang Fire in a Yang Earth world. No audience, no purpose, no deadline. Just making something because it is fun.\n\nWhat is yours? Tell us below.\n\nA Sky & Season short. Explore your free chart at skyandseason.com (link in bio).\n\n#skyandseason #innerconstellation #tenmirrors #joy #play #animatedshort #chineseastrology #bazi #fiveelements #yinyang",
         "series": "ten-mirrors",
         "status": "review"
@@ -159,20 +159,20 @@
       "world_name": "the sunlit plains",
       "feeling": "Steady money",
       "ten_god": "正財",
-      "status": "approved",
+      "status": "made",
       "made_date": "2026-11-18",
       "credits_used": 63,
-      "notes": "NOT POSTED (guard 5 Dec): post date 2026-12-03 passed but nothing posted: the Instagram token has been invalid since about 30 Nov (OAuthException 190 'session has been invalidated') and schedule/2026-12-03.json had also lost its evening entry (overwritten by a batch build). Stanley told 5 Dec. Re-slot to a new Tue/Thu/Sun date once posting works. | V01 sample made 7 Nov (63 credits). V1_T1 only 0.2-3.4 usable (ears lift + crest spike after 3.6 s); V2_T1 and V3_T1 pass. 22.6 s, 5.9 MB. Library: EPISODES/TEN_MIRRORS/TM001. Waiting for Stanley; nothing scheduled. | 11 Nov: Stanley approved block one; use as made with the block-one caption; queue for review on 17 Nov (post 3 Dec). | 18 Nov: queued for review as made (V01 from 7 Nov, 22.6 s, no new credits); credits_used stays 63. Repo media/2026-12-03, cover at 9.0 s (rain cloud greening the grass). Library file kept as SS_YIN-WATER-IN-THE-SUNLIT-PLAINS_V01.mp4.",
+      "notes": "RE-SLOTTED 6 Dec (guard): missed 2026-12-03 while the Instagram token was invalid; posting works again (5 and 6 Dec posted). New post date 2026-12-17 19:00 SGT (Tuesday/Thursday slot was free). Repo media/2026-12-17 + schedule evening status review; review page doc 2026-12-17 evening approval \"review\" (e1.mp4/e1-cover.jpg copied from 2026-12-03) - Stanley must press Approve reel again for the new date. Old 2026-12-03 entries left in place (past date, never posted). | NOT POSTED (guard 5 Dec): post date 2026-12-03 passed but nothing posted: the Instagram token has been invalid since about 30 Nov (OAuthException 190 'session has been invalidated') and schedule/2026-12-03.json had also lost its evening entry (overwritten by a batch build). Stanley told 5 Dec. Re-slot to a new Tue/Thu/Sun date once posting works. | V01 sample made 7 Nov (63 credits). V1_T1 only 0.2-3.4 usable (ears lift + crest spike after 3.6 s); V2_T1 and V3_T1 pass. 22.6 s, 5.9 MB. Library: EPISODES/TEN_MIRRORS/TM001. Waiting for Stanley; nothing scheduled. | 11 Nov: Stanley approved block one; use as made with the block-one caption; queue for review on 17 Nov (post 3 Dec). | 18 Nov: queued for review as made (V01 from 7 Nov, 22.6 s, no new credits); credits_used stays 63. Repo media/2026-12-03, cover at 9.0 s (rain cloud greening the grass). Library file kept as SS_YIN-WATER-IN-THE-SUNLIT-PLAINS_V01.mp4.",
       "block": 1,
       "order": 6,
       "title": "It Adds Up",
       "situation": "Small effort, every day",
       "dev_date": "2026-11-17",
-      "post_date": "2026-12-03",
+      "post_date": "2026-12-17",
       "evening_entry": {
         "type": "reel",
-        "video": "media/2026-12-03/evening-reel.mp4",
-        "cover": "media/2026-12-03/evening-cover.jpg",
+        "video": "media/2026-12-17/evening-reel.mp4",
+        "cover": "media/2026-12-17/evening-cover.jpg",
         "caption": "It adds up 🌧️\n\nThis is the Steady Money feeling: Yin Water in a Yang Fire world. A little, done patiently, in the right place, pays you back slowly and every time.\n\nWhat small thing are you doing every day right now? Tell us below.\n\nA Sky & Season short. Explore your free chart at skyandseason.com (link in bio).\n\n#skyandseason #innerconstellation #tenmirrors #consistency #smallsteps #animatedshort #chineseastrology #bazi #fiveelements #yinyang",
         "series": "ten-mirrors",
         "status": "review"
@@ -187,14 +187,14 @@
       "world_name": "the open ocean",
       "feeling": "Opportunity",
       "ten_god": "偏財",
-      "status": "approved",
+      "status": "posted",
       "block": 1,
       "order": 7,
       "title": "Now or Never",
       "situation": "Taking the chance",
       "dev_date": "2026-11-18",
       "post_date": "2026-12-06",
-      "notes": "V01 made 25 Nov: SS_TM_NOW-OR-NEVER_V01.mp4 (story 13.9 s + 4 s end card, 7.7 MB). One day, 62 credits: K1 PASS, K2 PASS (chained from K1, closer: he rides a wave holding the shell up); V1_T1 PASS 0.2-6.6 (reaches, shell slips past, disappointed then determined; cut before the shell turns pale); V2_T1 FAIL (small brown pebble flies past his hand 3.2-3.6 s, L60); V2B_T1 PASS whole clip. Hard cut V1 -> V2B (he leaves the rock in the cut; the jump itself is not shown, as the plan's Veo-safe staging says). Cover at 8.5 s. Review page files e1.mp4/e1-cover.jpg. Library EPISODES/TEN_MIRRORS/TM068.",
+      "notes": "POSTED 6 Dec 19:00 SGT: https://www.instagram.com/reel/Dgmo2U-hq0v/ (guard 6 Dec). | V01 made 25 Nov: SS_TM_NOW-OR-NEVER_V01.mp4 (story 13.9 s + 4 s end card, 7.7 MB). One day, 62 credits: K1 PASS, K2 PASS (chained from K1, closer: he rides a wave holding the shell up); V1_T1 PASS 0.2-6.6 (reaches, shell slips past, disappointed then determined; cut before the shell turns pale); V2_T1 FAIL (small brown pebble flies past his hand 3.2-3.6 s, L60); V2B_T1 PASS whole clip. Hard cut V1 -> V2B (he leaves the rock in the cut; the jump itself is not shown, as the plan's Veo-safe staging says). Cover at 8.5 s. Review page files e1.mp4/e1-cover.jpg. Library EPISODES/TEN_MIRRORS/TM068.",
       "made_date": "2026-11-25",
       "credits_used": 62,
       "evening_entry": {
@@ -204,7 +204,8 @@
         "caption": "Now or never 🌊\n\nThis is the Opportunity feeling: Yang Earth in a Yang Water world. Some chances only pass once. The safe rock will still be there.\n\nWhat is the best chance you ever took? Tell us below.\n\nA Sky & Season short. Explore your free chart at skyandseason.com (link in bio).\n\n#skyandseason #innerconstellation #tenmirrors #takethechance #opportunity #animatedshort #chineseastrology #bazi #fiveelements #yinyang",
         "series": "ten-mirrors",
         "status": "review"
-      }
+      },
+      "permalink": "https://www.instagram.com/reel/Dgmo2U-hq0v/"
     },
     {
       "id": "TM095",
@@ -1302,7 +1303,7 @@
   "daily_credit_cap": 80,
   "post_time_sgt": "19:00 (evening slot), Tue/Thu/Sun",
   "statuses": "todo -> made (in repo, evening status review) -> approved -> posted; or changes. made-not-queued = finished video in the library, not yet in the repo/review page.",
-  "last_run_date": "2026-12-05",
+  "last_run_date": "2026-12-06",
   "daily_spend": {
     "2026-12-01": 80
   }
