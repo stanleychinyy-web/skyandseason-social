@@ -1,15 +1,15 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "account": {
   "user_id": "17841425756609529",
   "username": "theskyandseason",
   "followers_count": 9,
   "follows_count": 13,
-  "media_count": 107,
+  "media_count": 109,
   "id": "28708829282060103",
   "last7d": {
-   "reach": 21,
-   "views": 28,
+   "reach": 30,
+   "views": 50,
    "accounts_engaged": 0,
    "total_interactions": 0,
    "profile_links_taps": 0,
@@ -22,6 +22,50 @@
   "data": []
  },
  "posts": [
+  {
+   "id": "18215725030367996",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-05T22:00:02+0000",
+   "permalink": "https://www.instagram.com/reel/DglPdAnhrVb/",
+   "sgt": "Sun 06 Dec 06:00",
+   "hook": "Born in a Monkey year? Today is a Tiger day, so go easy. Drop your ani",
+   "m": {
+    "reach": 3,
+    "views": 4,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 8772,
+    "ig_reels_video_view_total_time": 26317
+   },
+   "share_save_per_1k": 0.0,
+   "kind": "REELS"
+  },
+  {
+   "id": "18358646311270825",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-05T11:00:02+0000",
+   "permalink": "https://www.instagram.com/reel/DgkD9rzoysI/",
+   "sgt": "Sat 05 Dec 19:00",
+   "hook": "Send this to the friend who needs a word for 2027 ✨",
+   "m": {
+    "reach": 9,
+    "views": 14,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 5689,
+    "ig_reels_video_view_total_time": 51205
+   },
+   "share_save_per_1k": 0.0,
+   "kind": "REELS"
+  },
   {
    "id": "18124274368743695",
    "media_type": "VIDEO",
@@ -97,15 +141,15 @@
    "sgt": "Thu 26 Nov 19:00",
    "hook": "\"Wait, me?\" 🏮",
    "m": {
-    "reach": 4,
-    "views": 7,
+    "reach": 5,
+    "views": 8,
     "saved": 0,
     "shares": 0,
     "likes": 0,
     "comments": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 4907,
-    "ig_reels_video_view_total_time": 19628
+    "ig_reels_avg_watch_time": 4273,
+    "ig_reels_video_view_total_time": 21368
    },
    "share_save_per_1k": 0.0,
    "kind": "REELS"
@@ -656,50 +700,6 @@
     "total_interactions": 0,
     "ig_reels_avg_watch_time": 5780,
     "ig_reels_video_view_total_time": 92480
-   },
-   "share_save_per_1k": 0.0,
-   "kind": "REELS"
-  },
-  {
-   "id": "18389453422229981",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "timestamp": "2026-11-07T22:00:01+0000",
-   "permalink": "https://www.instagram.com/reel/DfdJUXhnOBQ/",
-   "sgt": "Sun 08 Nov 06:00",
-   "hook": "Today is a Dog day 🐕 Pause on your animal.",
-   "m": {
-    "reach": 4,
-    "views": 10,
-    "saved": 0,
-    "shares": 1,
-    "likes": 0,
-    "comments": 0,
-    "total_interactions": 1,
-    "ig_reels_avg_watch_time": 14671,
-    "ig_reels_video_view_total_time": 73356
-   },
-   "share_save_per_1k": 100.0,
-   "kind": "REELS"
-  },
-  {
-   "id": "18118357256517274",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "timestamp": "2026-11-07T11:00:02+0000",
-   "permalink": "https://www.instagram.com/reel/Dfb9xsNHFJz/",
-   "sgt": "Sat 07 Nov 19:00",
-   "hook": "Which element is the best listener? 👂",
-   "m": {
-    "reach": 10,
-    "views": 15,
-    "saved": 0,
-    "shares": 0,
-    "likes": 0,
-    "comments": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 10440,
-    "ig_reels_video_view_total_time": 114846
    },
    "share_save_per_1k": 0.0,
    "kind": "REELS"
