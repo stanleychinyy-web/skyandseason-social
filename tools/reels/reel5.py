@@ -7,7 +7,7 @@ Each Day Master / ranking card shows the matching elemental form (Yang stems = S
     (morning) or media/<date>/art5e/<NN>-<slug>.png (evening). Used for the hook and the most dramatic cards (~3 per reel).
   * DESIGNED card (all other cards): the elemental form cut-out (tools/assets/forms/form_<stem>.png) floating on a bright
     element gradient with drifting element particles; layout, colours and particles vary by date so no two days match.
-The hook uses the first SCENE card of the reel. Music only, no voice.
+The hook uses the first SCENE card of the reel. Music only, no voice; from 16 Dec a spec may add a sound-design opening (sfx.py).
 
   python3 tools/reels/reel5.py sky <date>                       -> media/<date>/reel.mp4 + cover.jpg
   python3 tools/reels/reel5.py ranking tools/rankings/<slug>.json <date> -> media/<date>/series-reel.mp4 + series-cover.jpg
@@ -287,9 +287,24 @@ def pick_mood(out):
     slot = 1 if 'series' in os.path.basename(out) else 0   # evening reels sit one mood ahead of morning ones on the same day
     return MOODS[((d - MOOD_START).days + slot) % len(MOODS)]
 
-def encode(frames, total, out):
-    music = f'{frames}/tune.m4a'
-    subprocess.run([sys.executable, f'{HERE}/music.py', music, '2', 'a', str(int(math.ceil(total / BAR))), pick_mood(out)], check=True)
+OPENINGS = ('breeze-bell', 'garden', 'cups', 'match', 'chime')
+
+def encode(frames, total, out, opening=None, lead=0.0):
+    """opening (Stanley 6 Dec 2026): a sound-design opening. The first `lead` seconds (the hook) carry only a quiet
+    synthesised cue from sfx.py; the music bed starts on card 1, on the bar, so the cuts still land on the beat."""
+    opening = os.environ.get('REEL_OPENING', opening or '') or None
+    if opening in ('none', 'off', '0'): opening = None
+    if opening and opening not in OPENINGS: raise SystemExit(f'opening must be one of {OPENINGS}')
+    music = f'{frames}/tune.m4a'; bed_len = total - lead if opening else total
+    subprocess.run([sys.executable, f'{HERE}/music.py', music, '2', 'a', str(int(math.ceil(bed_len / BAR))), pick_mood(out)], check=True)
+    if opening:
+        cue = f'{frames}/cue.wav'; mixed = f'{frames}/mix.m4a'
+        subprocess.run([sys.executable, f'{HERE}/sfx.py', cue, opening, f'{lead + 0.6:.3f}'], check=True)
+        ms = int(round(lead * 1000))
+        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', cue, '-i', music, '-filter_complex',
+                        f'[0:a]afade=t=out:st={lead - 0.1:.3f}:d=0.6[c];[1:a]adelay={ms}|{ms},afade=t=in:st={lead:.3f}:d=0.4[m];[c][m]amix=inputs=2:duration=longest:normalize=0[a]',
+                        '-map', '[a]', '-c:a', 'aac', '-b:a', '160k', mixed], check=True)
+        music = mixed; print('opening', opening, 'music from', round(lead, 2), 's')
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', str(FPS), '-i', f'{frames}/%05d.jpg', '-i', music, '-map', '0:v', '-map', '1:a', '-shortest',
                     '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '21', '-r', str(FPS), '-c:a', 'aac', '-b:a', '160k', '-ar', '48000', '-movflags', '+faststart', out], check=True)
 
@@ -341,7 +356,7 @@ def render(hook, cards, close, out_video, out_cover, card_len=CARD):
         ImageDraw.Draw(im).rectangle([0, H - 14, int(W * t / total), H], fill=GOLD)
         if abs(t - 1.4) < 0.5 / FPS: im.convert('RGB').save(out_cover, quality=92)
         im.convert('RGB').save(f'{frames}/{fr:05d}.jpg', quality=90)
-    encode(frames, total, out_video); shutil.rmtree(frames); print('v5', out_video, round(total, 1), 's')
+    encode(frames, total, out_video, hook.get('opening'), HOOK); shutil.rmtree(frames); print('v5', out_video, round(total, 1), 's')
 
 def art(dirp, key):
     hits = sorted(glob.glob(f'{dirp}/{key}*.png')) + sorted(glob.glob(f'{dirp}/{key}*.jpg'))
@@ -618,7 +633,8 @@ def y27_designed(c, seed, ivory=False):
 def y27(spec_path, date):
     """2027 reel: hook (a ChatGPT scene at media/<date>/art5e/hook.png, else designed), 2-5 cards, then the site's
     three-step 'your 2027 mark' close. Spec: tools/y2027/<slug>.json {tag, hook[2], note, cards[{kicker, title, who, pill,
-    head, body, form|animal|el}], cover_form, cta{line, sub}, caption}. Cards may have their own scene art5e/0N-*.png."""
+    head, body, form|animal|el}], cover_form, cta{line, sub}, caption, opening?}. opening: a sound-design
+    opening for the hook (breeze-bell|garden|cups|match|chime; REEL_OPENING overrides, 'none' turns it off). Cards may have their own scene art5e/0N-*.png."""
     sp = json.load(open(spec_path, encoding='utf-8')); A = f'{ROOT}/media/{date}/art5e'; cards = []
     cover = sp.get('cover_form', 'Yin Fire')
     for i, c in enumerate(sp['cards']):
@@ -632,7 +648,7 @@ def y27(spec_path, date):
     first = art(A, 'hook')
     if not first: print(f'WARNING: no SCENE image in {A}/hook.png; designed hook (fallback)')
     hook = dict(img=first, designed=None if first else y27_designed({'form': cover}, f'{date}-yhook'), date=sp.get('tag', '2027 · THE FIRE GOAT YEAR'),
-                lead=sp['hook'][0], line=sp['hook'][1], note=sp.get('note', 'What it means for you…'))
+                lead=sp['hook'][0], line=sp['hook'][1], note=sp.get('note', 'What it means for you…'), opening=sp.get('opening'))
     cta = sp.get('cta', {})
     close = dict(line=cta.get('line', "What's YOUR 2027 mark?"), sub=cta.get('sub', 'Every chart meets 2027 differently.'), rows=Y27_CTA,
                  accent_deep=DEEP['Fire'], designed=y27_designed({'form': cover}, f'{date}-yclose'), len=2 * BAR)
