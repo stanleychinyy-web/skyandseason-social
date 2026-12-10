@@ -216,14 +216,14 @@
       "world_name": "the sprout garden",
       "feeling": "Insight",
       "ten_god": "偏印",
-      "status": "approved",
+      "status": "posted",
       "block": 1,
       "order": 8,
       "title": "Just Watching",
       "situation": "The quiet one who notices",
       "dev_date": "2026-11-19",
       "post_date": "2026-12-08",
-      "notes": "V01 made 28 Nov: SS_TM_JUST-WATCHING_V01.mp4 (story 14.3 s + 4 s end card, 4.1 MB): library TAKES/TM095_V1E_T1 0.2-6.8 -> 6-frame dissolve -> TM095_V2_T1 0.2-7.9, end card V2, music_tm095.py (loudnorm -16 LUFS added: pyfluidsynth output was ~17 dB quieter than earlier reels). Takes naming: the library file TM095_V1E_T1.mp4 is the Flow clip 'Woman floating amidst pink petals' (hands together at chest) that the 28 Nov 16:06 run called V1D_T1 and passed; library TM095_V1D_T1 = 'Character floating in garden breeze' (FAIL, crest spike) and TM095_V1C_T1 = 'Character watching drifting pink petals' (FAIL). 28 Nov 20:00 tile-strip QC (1 fps + 2 fps head crops) of V1E_T1: on-model every frame: two hanging ears, compact curled flame crest (same as V2_T1/K2B), hands at chest, floats; she turns calmly from three-quarter to face us ~3 s (no spike). V2_T1 re-checked PASS. Restaged: V1 no longer shows her eyes travelling down to the droplet (Veo kept turning her head and spiking the crest, L61/L62); V1 is now her calm and still in the busy petal swirl with the droplet visible under the leaf; V2 droplet + rainbow as planned. Credits: 26 Nov 64, 27 Nov ~41 (library BUILD.txt said ~62), 28 Nov 0. Downloads still holds copies of the three V1C/V1D/V1E clips (no delete tool on the device bridge).",
+      "notes": "POSTED 8 Dec 19:00 SGT: https://www.instagram.com/reel/DgryU9Wu2MD/ (guard 10 Dec). | V01 made 28 Nov: SS_TM_JUST-WATCHING_V01.mp4 (story 14.3 s + 4 s end card, 4.1 MB): library TAKES/TM095_V1E_T1 0.2-6.8 -> 6-frame dissolve -> TM095_V2_T1 0.2-7.9, end card V2, music_tm095.py (loudnorm -16 LUFS added: pyfluidsynth output was ~17 dB quieter than earlier reels). Takes naming: the library file TM095_V1E_T1.mp4 is the Flow clip 'Woman floating amidst pink petals' (hands together at chest) that the 28 Nov 16:06 run called V1D_T1 and passed; library TM095_V1D_T1 = 'Character floating in garden breeze' (FAIL, crest spike) and TM095_V1C_T1 = 'Character watching drifting pink petals' (FAIL). 28 Nov 20:00 tile-strip QC (1 fps + 2 fps head crops) of V1E_T1: on-model every frame: two hanging ears, compact curled flame crest (same as V2_T1/K2B), hands at chest, floats; she turns calmly from three-quarter to face us ~3 s (no spike). V2_T1 re-checked PASS. Restaged: V1 no longer shows her eyes travelling down to the droplet (Veo kept turning her head and spiking the crest, L61/L62); V1 is now her calm and still in the busy petal swirl with the droplet visible under the leaf; V2 droplet + rainbow as planned. Credits: 26 Nov 64, 27 Nov ~41 (library BUILD.txt said ~62), 28 Nov 0. Downloads still holds copies of the three V1C/V1D/V1E clips (no delete tool on the device bridge).",
       "credits_used": 105,
       "made_date": "2026-11-28",
       "evening_entry": {
@@ -233,7 +233,8 @@
         "caption": "Not shy. Just watching 🕯️\n\nThis is the Insight feeling: Yin Fire in a Yin Wood world. While everyone else is busy, someone at the edge is noticing the thing that matters.\n\nTag the quiet one who always notices 👇\n\nA Sky & Season short. Explore your free chart at skyandseason.com (link in bio).\n\n#skyandseason #innerconstellation #tenmirrors #introvert #quietones #animatedshort #chineseastrology #bazi #fiveelements #yinyang",
         "series": "ten-mirrors",
         "status": "review"
-      }
+      },
+      "permalink": "https://www.instagram.com/reel/DgryU9Wu2MD/"
     },
     {
       "id": "TM002",
@@ -1303,7 +1304,7 @@
   "daily_credit_cap": 80,
   "post_time_sgt": "19:00 (evening slot), Tue/Thu/Sun",
   "statuses": "todo -> made (in repo, evening status review) -> approved -> posted; or changes. made-not-queued = finished video in the library, not yet in the repo/review page.",
-  "last_run_date": "2026-12-08",
+  "last_run_date": "2026-12-10",
   "daily_spend": {
     "2026-12-01": 80
   }
