@@ -1,19 +1,19 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-13",
  "account": {
   "user_id": "17841425756609529",
   "username": "theskyandseason",
   "followers_count": 9,
-  "follows_count": 13,
-  "media_count": 109,
+  "follows_count": 21,
+  "media_count": 117,
   "id": "28708829282060103",
   "last7d": {
-   "reach": 30,
-   "views": 50,
-   "accounts_engaged": 0,
-   "total_interactions": 0,
+   "reach": 47,
+   "views": 148,
+   "accounts_engaged": 1,
+   "total_interactions": 1,
    "profile_links_taps": 0,
-   "likes": 0,
+   "likes": 1,
    "shares": 0,
    "saves": 0
   }
@@ -23,6 +23,182 @@
  },
  "posts": [
   {
+   "id": "18458609986132783",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-12T22:00:02+0000",
+   "permalink": "https://www.instagram.com/reel/Dg3RA2hhfEJ/",
+   "sgt": "Sun 13 Dec 06:00",
+   "hook": "Born in a Rabbit year? Today is a Rooster day, so go easy. Drop your a",
+   "m": {
+    "reach": 3,
+    "views": 3,
+    "saved": 0,
+    "shares": 0,
+    "likes": 1,
+    "comments": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 3699,
+    "ig_reels_video_view_total_time": 11098
+   },
+   "share_save_per_1k": 0.0,
+   "kind": "REELS"
+  },
+  {
+   "id": "18122284120790447",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-12T11:00:02+0000",
+   "permalink": "https://www.instagram.com/reel/Dg2FfdOTk7V/",
+   "sgt": "Sat 12 Dec 19:00",
+   "hook": "Tag the Dog who never forgets a promise 🐕",
+   "m": {
+    "reach": 3,
+    "views": 8,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 11454,
+    "ig_reels_video_view_total_time": 34362
+   },
+   "share_save_per_1k": 0.0,
+   "kind": "REELS"
+  },
+  {
+   "id": "18083303819558297",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-11T11:00:01+0000",
+   "permalink": "https://www.instagram.com/reel/DgzguWnBAgi/",
+   "sgt": "Fri 11 Dec 19:00",
+   "hook": "Send this to the Rat who keeps things to themselves 🐀",
+   "m": {
+    "reach": 15,
+    "views": 16,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 4338,
+    "ig_reels_video_view_total_time": 60733
+   },
+   "share_save_per_1k": 0.0,
+   "kind": "REELS"
+  },
+  {
+   "id": "18353804929286986",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-10T11:00:01+0000",
+   "permalink": "https://www.instagram.com/reel/Dgw77FjBvyL/",
+   "sgt": "Thu 10 Dec 19:00",
+   "hook": "Someone left the light on 💛",
+   "m": {
+    "reach": 8,
+    "views": 8,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 4121,
+    "ig_reels_video_view_total_time": 32970
+   },
+   "share_save_per_1k": 0.0,
+   "kind": "REELS"
+  },
+  {
+   "id": "18119492363611649",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-09T11:00:02+0000",
+   "permalink": "https://www.instagram.com/reel/DguXJurpAfJ/",
+   "sgt": "Wed 09 Dec 19:00",
+   "hook": "Tag a Goat friend: 2027 is their own year 🐐",
+   "m": {
+    "reach": 3,
+    "views": 6,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 4351,
+    "ig_reels_video_view_total_time": 13053
+   },
+   "share_save_per_1k": 0.0,
+   "kind": "REELS"
+  },
+  {
+   "id": "18160071385854583",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-08T11:00:02+0000",
+   "permalink": "https://www.instagram.com/reel/DgryU9Wu2MD/",
+   "sgt": "Tue 08 Dec 19:00",
+   "hook": "Not shy. Just watching 🕯️",
+   "m": {
+    "reach": 17,
+    "views": 19,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 3570,
+    "ig_reels_video_view_total_time": 64271
+   },
+   "share_save_per_1k": 0.0,
+   "kind": "REELS"
+  },
+  {
+   "id": "18121576282816024",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-07T11:00:02+0000",
+   "permalink": "https://www.instagram.com/reel/DgpNkYLJb8h/",
+   "sgt": "Mon 07 Dec 19:00",
+   "hook": "Tag an Ox who's about to have a busy 2027 🐂",
+   "m": {
+    "reach": 10,
+    "views": 12,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 5638,
+    "ig_reels_video_view_total_time": 56382
+   },
+   "share_save_per_1k": 0.0,
+   "kind": "REELS"
+  },
+  {
+   "id": "18151856794528518",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-06T11:00:02+0000",
+   "permalink": "https://www.instagram.com/reel/Dgmo2U-hq0v/",
+   "sgt": "Sun 06 Dec 19:00",
+   "hook": "Now or never 🌊",
+   "m": {
+    "reach": 7,
+    "views": 8,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 5154,
+    "ig_reels_video_view_total_time": 36081
+   },
+   "share_save_per_1k": 0.0,
+   "kind": "REELS"
+  },
+  {
    "id": "18215725030367996",
    "media_type": "VIDEO",
    "media_product_type": "REELS",
@@ -31,15 +207,15 @@
    "sgt": "Sun 06 Dec 06:00",
    "hook": "Born in a Monkey year? Today is a Tiger day, so go easy. Drop your ani",
    "m": {
-    "reach": 3,
-    "views": 4,
+    "reach": 6,
+    "views": 7,
     "saved": 0,
     "shares": 0,
     "likes": 0,
     "comments": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 8772,
-    "ig_reels_video_view_total_time": 26317
+    "ig_reels_avg_watch_time": 5644,
+    "ig_reels_video_view_total_time": 33864
    },
    "share_save_per_1k": 0.0,
    "kind": "REELS"
@@ -53,15 +229,15 @@
    "sgt": "Sat 05 Dec 19:00",
    "hook": "Send this to the friend who needs a word for 2027 ✨",
    "m": {
-    "reach": 9,
-    "views": 14,
+    "reach": 10,
+    "views": 15,
     "saved": 0,
     "shares": 0,
     "likes": 0,
     "comments": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 5689,
-    "ig_reels_video_view_total_time": 51205
+    "ig_reels_avg_watch_time": 5151,
+    "ig_reels_video_view_total_time": 51518
    },
    "share_save_per_1k": 0.0,
    "kind": "REELS"
@@ -75,15 +251,15 @@
    "sgt": "Sun 29 Nov 19:00",
    "hook": "When someone makes it look easy 🍃",
    "m": {
-    "reach": 19,
+    "reach": 20,
     "views": 22,
     "saved": 0,
     "shares": 0,
     "likes": 0,
     "comments": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 4206,
-    "ig_reels_video_view_total_time": 79931
+    "ig_reels_avg_watch_time": 4293,
+    "ig_reels_video_view_total_time": 85879
    },
    "share_save_per_1k": 0.0,
    "kind": "REELS"
@@ -97,15 +273,15 @@
    "sgt": "Sat 28 Nov 19:00",
    "hook": "Send this to the friend born in January who thinks they know their ani",
    "m": {
-    "reach": 16,
-    "views": 19,
+    "reach": 17,
+    "views": 20,
     "saved": 0,
     "shares": 0,
     "likes": 0,
     "comments": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 4851,
-    "ig_reels_video_view_total_time": 77622
+    "ig_reels_avg_watch_time": 5114,
+    "ig_reels_video_view_total_time": 92052
    },
    "share_save_per_1k": 0.0,
    "kind": "REELS"
@@ -164,14 +340,14 @@
    "hook": "Is this you? The one who remembers how everyone takes their kopi ☕",
    "m": {
     "reach": 17,
-    "views": 18,
+    "views": 19,
     "saved": 0,
     "shares": 0,
     "likes": 0,
     "comments": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 1646,
-    "ig_reels_video_view_total_time": 27996
+    "ig_reels_avg_watch_time": 1612,
+    "ig_reels_video_view_total_time": 29018
    },
    "share_save_per_1k": 0.0,
    "kind": "REELS"
@@ -302,8 +478,8 @@
     "likes": 1,
     "comments": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 5444,
-    "ig_reels_video_view_total_time": 500858
+    "ig_reels_avg_watch_time": 5489,
+    "ig_reels_video_view_total_time": 510544
    },
    "share_save_per_1k": 0.0,
    "kind": "REELS"
@@ -436,270 +612,6 @@
     "total_interactions": 0,
     "ig_reels_avg_watch_time": 7071,
     "ig_reels_video_view_total_time": 113150
-   },
-   "share_save_per_1k": 0.0,
-   "kind": "REELS"
-  },
-  {
-   "id": "18109564523460542",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "timestamp": "2026-11-14T11:00:01+0000",
-   "permalink": "https://www.instagram.com/reel/Dft_SehmaES/",
-   "sgt": "Sat 14 Nov 19:00",
-   "hook": "Which element is the office sunshine? ☀️",
-   "m": {
-    "reach": 17,
-    "views": 21,
-    "saved": 0,
-    "shares": 0,
-    "likes": 0,
-    "comments": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 1624,
-    "ig_reels_video_view_total_time": 30856
-   },
-   "share_save_per_1k": 0.0,
-   "kind": "REELS"
-  },
-  {
-   "id": "18091398101264821",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "timestamp": "2026-11-13T22:00:02+0000",
-   "permalink": "https://www.instagram.com/reel/DfsmDjbjDTL/",
-   "sgt": "Sat 14 Nov 06:00",
-   "hook": "Saturday's Sky is Yang Water, The Ocean 🌊 Find your element below.",
-   "m": {
-    "reach": 28,
-    "views": 29,
-    "saved": 0,
-    "shares": 0,
-    "likes": 0,
-    "comments": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 1234,
-    "ig_reels_video_view_total_time": 33337
-   },
-   "share_save_per_1k": 0.0,
-   "kind": "REELS"
-  },
-  {
-   "id": "18221579713357416",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "timestamp": "2026-11-13T11:00:02+0000",
-   "permalink": "https://www.instagram.com/reel/Dfra2j-mThq/",
-   "sgt": "Fri 13 Nov 19:00",
-   "hook": "Tag the one who goes back for round four 🍤",
-   "m": {
-    "reach": 4,
-    "views": 5,
-    "saved": 0,
-    "shares": 0,
-    "likes": 0,
-    "comments": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 9193,
-    "ig_reels_video_view_total_time": 36772
-   },
-   "share_save_per_1k": 0.0,
-   "kind": "REELS"
-  },
-  {
-   "id": "17999492547042763",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "timestamp": "2026-11-12T22:00:01+0000",
-   "permalink": "https://www.instagram.com/reel/DfqBRo-AhKX/",
-   "sgt": "Fri 13 Nov 06:00",
-   "hook": "Friday's Sky is Yin Metal, The Jewel 💎 Find your element below.",
-   "m": {
-    "reach": 19,
-    "views": 21,
-    "saved": 0,
-    "shares": 0,
-    "likes": 0,
-    "comments": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 3111,
-    "ig_reels_video_view_total_time": 59112
-   },
-   "share_save_per_1k": 0.0,
-   "kind": "REELS"
-  },
-  {
-   "id": "18237618181321259",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "timestamp": "2026-11-12T11:00:01+0000",
-   "permalink": "https://www.instagram.com/reel/Dfo1u11lLut/",
-   "sgt": "Thu 12 Nov 19:00",
-   "hook": "Sky held a handful of soft soil, and the whole field began to bloom 🌱",
-   "m": {
-    "reach": 26,
-    "views": 29,
-    "saved": 0,
-    "shares": 0,
-    "likes": 0,
-    "comments": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 3069,
-    "ig_reels_video_view_total_time": 82888
-   },
-   "share_save_per_1k": 0.0,
-   "kind": "REELS"
-  },
-  {
-   "id": "18569146870079454",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "timestamp": "2026-11-11T22:00:01+0000",
-   "permalink": "https://www.instagram.com/reel/DfndE62D9Nx/",
-   "sgt": "Thu 12 Nov 06:00",
-   "hook": "Thursday's Sky is Yang Metal, The Raw Blade ⚔️ Find your element below",
-   "m": {
-    "reach": 9,
-    "views": 11,
-    "saved": 0,
-    "shares": 0,
-    "likes": 0,
-    "comments": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 5817,
-    "ig_reels_video_view_total_time": 52359
-   },
-   "share_save_per_1k": 0.0,
-   "kind": "REELS"
-  },
-  {
-   "id": "17915889255501341",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "timestamp": "2026-11-10T22:00:01+0000",
-   "permalink": "https://www.instagram.com/reel/Dfk3xT5krVf/",
-   "sgt": "Wed 11 Nov 06:00",
-   "hook": "Wednesday's Sky is Yin Earth, The Fertile Field 🌾 Find your element be",
-   "m": {
-    "reach": 12,
-    "views": 17,
-    "saved": 1,
-    "shares": 0,
-    "likes": 1,
-    "comments": 0,
-    "total_interactions": 2,
-    "ig_reels_avg_watch_time": 8469,
-    "ig_reels_video_view_total_time": 110097
-   },
-   "share_save_per_1k": 58.8,
-   "kind": "REELS"
-  },
-  {
-   "id": "17929699245428133",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "timestamp": "2026-11-10T11:00:02+0000",
-   "permalink": "https://www.instagram.com/reel/DfjsJNSj9VL/",
-   "sgt": "Tue 10 Nov 19:00",
-   "hook": "Season caught one golden ray, and the whole sky opened up ☀️",
-   "m": {
-    "reach": 15,
-    "views": 20,
-    "saved": 0,
-    "shares": 0,
-    "likes": 0,
-    "comments": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 1658,
-    "ig_reels_video_view_total_time": 24873
-   },
-   "share_save_per_1k": 0.0,
-   "kind": "REELS"
-  },
-  {
-   "id": "18101272307397744",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "timestamp": "2026-11-09T22:00:01+0000",
-   "permalink": "https://www.instagram.com/reel/DfiS09jkkd5/",
-   "sgt": "Tue 10 Nov 06:00",
-   "hook": "Tuesday's Sky is Yang Earth, The Mountain ⛰️ Find your element below.",
-   "m": {
-    "reach": 5,
-    "views": 7,
-    "saved": 0,
-    "shares": 0,
-    "likes": 0,
-    "comments": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 2526,
-    "ig_reels_video_view_total_time": 12633
-   },
-   "share_save_per_1k": 0.0,
-   "kind": "REELS"
-  },
-  {
-   "id": "18078215567733379",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "timestamp": "2026-11-09T11:00:01+0000",
-   "permalink": "https://www.instagram.com/reel/DfhHTAllrdJ/",
-   "sgt": "Mon 09 Nov 19:00",
-   "hook": "Tag the one who yam sengs the loudest 🥂",
-   "m": {
-    "reach": 23,
-    "views": 26,
-    "saved": 0,
-    "shares": 0,
-    "likes": 0,
-    "comments": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 7711,
-    "ig_reels_video_view_total_time": 177367
-   },
-   "share_save_per_1k": 0.0,
-   "kind": "REELS"
-  },
-  {
-   "id": "18105511541570268",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "timestamp": "2026-11-08T22:00:01+0000",
-   "permalink": "https://www.instagram.com/reel/DffuH2iDe5r/",
-   "sgt": "Mon 09 Nov 06:00",
-   "hook": "Monday's Sky is Yin Fire, The Candle Flame 🕯️ Find your element below.",
-   "m": {
-    "reach": 40,
-    "views": 41,
-    "saved": 0,
-    "shares": 0,
-    "likes": 0,
-    "comments": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 3935,
-    "ig_reels_video_view_total_time": 149551
-   },
-   "share_save_per_1k": 0.0,
-   "kind": "REELS"
-  },
-  {
-   "id": "17930883078427438",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "timestamp": "2026-11-08T11:00:03+0000",
-   "permalink": "https://www.instagram.com/reel/DfeikvZDWJB/",
-   "sgt": "Sun 08 Nov 19:00",
-   "hook": "Sky found one small flame in the dark, and the whole garden began to g",
-   "m": {
-    "reach": 17,
-    "views": 21,
-    "saved": 0,
-    "shares": 0,
-    "likes": 0,
-    "comments": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 5780,
-    "ig_reels_video_view_total_time": 92480
    },
    "share_save_per_1k": 0.0,
    "kind": "REELS"
