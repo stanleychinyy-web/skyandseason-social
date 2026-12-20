@@ -1,0 +1,423 @@
+{
+ "date": "2026-12-20",
+ "account": {
+  "user_id": "17841425756609529",
+  "username": "theskyandseason",
+  "followers_count": 9,
+  "follows_count": 21,
+  "media_count": 117,
+  "id": "28708829282060103",
+  "last7d": {
+   "reach": 8,
+   "views": 28,
+   "accounts_engaged": 1,
+   "total_interactions": 1,
+   "profile_links_taps": 0,
+   "likes": 1,
+   "shares": 0,
+   "saves": 0
+  }
+ },
+ "country": {
+  "data": []
+ },
+ "posts": [
+  {
+   "id": "18458609986132783",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-12T22:00:02+0000",
+   "permalink": "https://www.instagram.com/reel/Dg3RA2hhfEJ/",
+   "sgt": "Sun 13 Dec 06:00",
+   "hook": "Born in a Rabbit year? Today is a Rooster day, so go easy. Drop your a",
+   "m": {
+    "reach": 6,
+    "views": 6,
+    "saved": 0,
+    "shares": 0,
+    "likes": 1,
+    "comments": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 2520,
+    "ig_reels_video_view_total_time": 15120
+   },
+   "share_save_per_1k": 0.0,
+   "kind": "REELS"
+  },
+  {
+   "id": "18122284120790447",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-12T11:00:02+0000",
+   "permalink": "https://www.instagram.com/reel/Dg2FfdOTk7V/",
+   "sgt": "Sat 12 Dec 19:00",
+   "hook": "Tag the Dog who never forgets a promise 🐕",
+   "m": {
+    "reach": 3,
+    "views": 8,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 11454,
+    "ig_reels_video_view_total_time": 34362
+   },
+   "share_save_per_1k": 0.0,
+   "kind": "REELS"
+  },
+  {
+   "id": "18083303819558297",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-11T11:00:01+0000",
+   "permalink": "https://www.instagram.com/reel/DgzguWnBAgi/",
+   "sgt": "Fri 11 Dec 19:00",
+   "hook": "Send this to the Rat who keeps things to themselves 🐀",
+   "m": {
+    "reach": 15,
+    "views": 16,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 4338,
+    "ig_reels_video_view_total_time": 60733
+   },
+   "share_save_per_1k": 0.0,
+   "kind": "REELS"
+  },
+  {
+   "id": "18353804929286986",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-10T11:00:01+0000",
+   "permalink": "https://www.instagram.com/reel/Dgw77FjBvyL/",
+   "sgt": "Thu 10 Dec 19:00",
+   "hook": "Someone left the light on 💛",
+   "m": {
+    "reach": 8,
+    "views": 8,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 4121,
+    "ig_reels_video_view_total_time": 32970
+   },
+   "share_save_per_1k": 0.0,
+   "kind": "REELS"
+  },
+  {
+   "id": "18119492363611649",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-09T11:00:02+0000",
+   "permalink": "https://www.instagram.com/reel/DguXJurpAfJ/",
+   "sgt": "Wed 09 Dec 19:00",
+   "hook": "Tag a Goat friend: 2027 is their own year 🐐",
+   "m": {
+    "reach": 4,
+    "views": 7,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 4653,
+    "ig_reels_video_view_total_time": 18613
+   },
+   "share_save_per_1k": 0.0,
+   "kind": "REELS"
+  },
+  {
+   "id": "18160071385854583",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-08T11:00:02+0000",
+   "permalink": "https://www.instagram.com/reel/DgryU9Wu2MD/",
+   "sgt": "Tue 08 Dec 19:00",
+   "hook": "Not shy. Just watching 🕯️",
+   "m": {
+    "reach": 17,
+    "views": 19,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 3570,
+    "ig_reels_video_view_total_time": 64271
+   },
+   "share_save_per_1k": 0.0,
+   "kind": "REELS"
+  },
+  {
+   "id": "18121576282816024",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-07T11:00:02+0000",
+   "permalink": "https://www.instagram.com/reel/DgpNkYLJb8h/",
+   "sgt": "Mon 07 Dec 19:00",
+   "hook": "Tag an Ox who's about to have a busy 2027 🐂",
+   "m": {
+    "reach": 10,
+    "views": 12,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 5638,
+    "ig_reels_video_view_total_time": 56382
+   },
+   "share_save_per_1k": 0.0,
+   "kind": "REELS"
+  },
+  {
+   "id": "18151856794528518",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-06T11:00:02+0000",
+   "permalink": "https://www.instagram.com/reel/Dgmo2U-hq0v/",
+   "sgt": "Sun 06 Dec 19:00",
+   "hook": "Now or never 🌊",
+   "m": {
+    "reach": 7,
+    "views": 8,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 5154,
+    "ig_reels_video_view_total_time": 36081
+   },
+   "share_save_per_1k": 0.0,
+   "kind": "REELS"
+  },
+  {
+   "id": "18215725030367996",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-05T22:00:02+0000",
+   "permalink": "https://www.instagram.com/reel/DglPdAnhrVb/",
+   "sgt": "Sun 06 Dec 06:00",
+   "hook": "Born in a Monkey year? Today is a Tiger day, so go easy. Drop your ani",
+   "m": {
+    "reach": 6,
+    "views": 7,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 5644,
+    "ig_reels_video_view_total_time": 33864
+   },
+   "share_save_per_1k": 0.0,
+   "kind": "REELS"
+  },
+  {
+   "id": "18358646311270825",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-05T11:00:02+0000",
+   "permalink": "https://www.instagram.com/reel/DgkD9rzoysI/",
+   "sgt": "Sat 05 Dec 19:00",
+   "hook": "Send this to the friend who needs a word for 2027 ✨",
+   "m": {
+    "reach": 10,
+    "views": 15,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 5151,
+    "ig_reels_video_view_total_time": 51518
+   },
+   "share_save_per_1k": 0.0,
+   "kind": "REELS"
+  },
+  {
+   "id": "18124274368743695",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-11-29T11:00:01+0000",
+   "permalink": "https://www.instagram.com/reel/DgUnMkMToMj/",
+   "sgt": "Sun 29 Nov 19:00",
+   "hook": "When someone makes it look easy 🍃",
+   "m": {
+    "reach": 20,
+    "views": 22,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 4293,
+    "ig_reels_video_view_total_time": 85879
+   },
+   "share_save_per_1k": 0.0,
+   "kind": "REELS"
+  },
+  {
+   "id": "18121799153088819",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-11-28T11:00:01+0000",
+   "permalink": "https://www.instagram.com/reel/DgSCZsNoKvA/",
+   "sgt": "Sat 28 Nov 19:00",
+   "hook": "Send this to the friend born in January who thinks they know their ani",
+   "m": {
+    "reach": 17,
+    "views": 20,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 5114,
+    "ig_reels_video_view_total_time": 92052
+   },
+   "share_save_per_1k": 0.0,
+   "kind": "REELS"
+  },
+  {
+   "id": "18115009112165841",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-11-27T11:00:02+0000",
+   "permalink": "https://www.instagram.com/reel/DgPdnrBiMAA/",
+   "sgt": "Fri 27 Nov 19:00",
+   "hook": "Send this to the friend already planning 2027 🏮",
+   "m": {
+    "reach": 6,
+    "views": 10,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 6230,
+    "ig_reels_video_view_total_time": 37383
+   },
+   "share_save_per_1k": 0.0,
+   "kind": "REELS"
+  },
+  {
+   "id": "18009568571989390",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-11-26T11:00:02+0000",
+   "permalink": "https://www.instagram.com/reel/DgM41ETNtzS/",
+   "sgt": "Thu 26 Nov 19:00",
+   "hook": "\"Wait, me?\" 🏮",
+   "m": {
+    "reach": 5,
+    "views": 8,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 4273,
+    "ig_reels_video_view_total_time": 21368
+   },
+   "share_save_per_1k": 0.0,
+   "kind": "REELS"
+  },
+  {
+   "id": "17960347137336424",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-11-25T11:00:02+0000",
+   "permalink": "https://www.instagram.com/reel/DgKULsZBvE3/",
+   "sgt": "Wed 25 Nov 19:00",
+   "hook": "Is this you? The one who remembers how everyone takes their kopi ☕",
+   "m": {
+    "reach": 17,
+    "views": 19,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 1612,
+    "ig_reels_video_view_total_time": 29018
+   },
+   "share_save_per_1k": 0.0,
+   "kind": "REELS"
+  },
+  {
+   "id": "18122443288766859",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-11-24T11:00:02+0000",
+   "permalink": "https://www.instagram.com/reel/DgHvPNzithI/",
+   "sgt": "Tue 24 Nov 19:00",
+   "hook": "Finding your people 🌱",
+   "m": {
+    "reach": 37,
+    "views": 41,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 3573,
+    "ig_reels_video_view_total_time": 135801
+   },
+   "share_save_per_1k": 0.0,
+   "kind": "REELS"
+  },
+  {
+   "id": "18125355154731041",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-11-23T11:00:02+0000",
+   "permalink": "https://www.instagram.com/reel/DgFKZJTIIqe/",
+   "sgt": "Mon 23 Nov 19:00",
+   "hook": "Send this to the colleague who sits next to you in every long meeting ",
+   "m": {
+    "reach": 17,
+    "views": 17,
+    "saved": 0,
+    "shares": 0,
+    "likes": 0,
+    "comments": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 3778,
+    "ig_reels_video_view_total_time": 64229
+   },
+   "share_save_per_1k": 0.0,
+   "kind": "REELS"
+  },
+  {
+   "id": "18099865391125471",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-11-22T11:00:01+0000",
+   "permalink": "https://www.instagram.com/reel/DgClosKEpjf/",
+   "sgt": "Sun 22 Nov 19:00",
+   "hook": "That deadline feeling ⏳",
+   "m": {
+    "reach": 86,
+    "views": 100,
+    "saved": 0,
+    "shares": 0,
+    "likes": 4,
+    "comments": 0,
+    "total_interactions": 4,
+    "ig_reels_avg_watch_time": 5185,
+    "ig_reels_video_view_total_time": 461520
+   },
+   "share_save_per_1k": 0.0,
+   "kind": "REELS"
+  }
+ ],
+ "errors": []
+}
