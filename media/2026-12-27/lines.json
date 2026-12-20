@@ -1,0 +1,52 @@
+[
+ {
+  "element": "Yang Wood",
+  "type": "Rival",
+  "line": "Someone gets there first today. Share the table; the chat's better anyway."
+ },
+ {
+  "element": "Yin Wood",
+  "type": "Friend",
+  "line": "Your kind of people are near today. A slow kopi together fixes the week."
+ },
+ {
+  "element": "Yang Fire",
+  "type": "Support",
+  "line": "You're looked after today. Let someone else choose the lunch spot."
+ },
+ {
+  "element": "Yin Fire",
+  "type": "Insight",
+  "line": "A calm insight comes today. Look back at 2026 for five quiet minutes."
+ },
+ {
+  "element": "Yang Earth",
+  "type": "Recognition",
+  "line": "Your steady help gets noticed today. Expect a warm thank-you text."
+ },
+ {
+  "element": "Yin Earth",
+  "type": "Pressure",
+  "line": "Sunday asks a bit more of you. One chore, done well, then rest."
+ },
+ {
+  "element": "Yang Metal",
+  "type": "Steady-money",
+  "line": "Smart money suits you today. Sketch a simple budget for the New Year."
+ },
+ {
+  "element": "Yin Metal",
+  "type": "Opportunity",
+  "line": "A nice chance turns up today. A spare ticket or a free seat? Take it."
+ },
+ {
+  "element": "Yang Water",
+  "type": "Speak-up",
+  "line": "Your words carry today. Call the friend you've only texted all year."
+ },
+ {
+  "element": "Yin Water",
+  "type": "Joy",
+  "line": "Sunday feels sweet for you. Long nap, good book, no alarms."
+ }
+]

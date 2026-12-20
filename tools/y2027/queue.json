@@ -183,7 +183,8 @@
   "animals": [
    "Ox"
   ],
-  "used": false
+  "used": true,
+  "spec": "clash-year-myth.json"
  },
  {
   "date": "2026-12-23",
@@ -196,7 +197,8 @@
    "Tiger"
   ],
   "el": "Wood",
-  "used": false
+  "used": true,
+  "spec": "animal-tiger.json"
  },
  {
   "date": "2026-12-25",
@@ -209,7 +211,8 @@
    "Dragon"
   ],
   "el": "Earth",
-  "used": false
+  "used": true,
+  "spec": "animal-dragon.json"
  },
  {
   "date": "2026-12-26",
@@ -222,7 +225,8 @@
    "Snake"
   ],
   "el": "Fire",
-  "used": false
+  "used": true,
+  "spec": "animal-snake.json"
  },
  {
   "date": "2026-12-28",
@@ -235,7 +239,8 @@
    "Monkey"
   ],
   "el": "Metal",
-  "used": false
+  "used": true,
+  "spec": "animal-monkey.json"
  },
  {
   "date": "2026-12-30",

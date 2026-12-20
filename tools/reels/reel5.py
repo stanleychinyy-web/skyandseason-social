@@ -331,7 +331,7 @@ def render(hook, cards, close, out_video, out_cover, card_len=CARD):
             if lite:   # card template B: ink and gold on ivory, serif title, no drop shadows
                 shadow_text(im, (100, 120), c['kicker'], F(40, 600), GOLD_DEEP, False)
                 tl = c.get('title_lines', 1); tf = SERIF(150 if tl == 1 else 112, 600)
-                while tf.size > 84 and len(wrap(d, c['title'], tf, W - 200)) > tl: tf = SERIF(tf.size - 6, 600)
+                while tf.size > 84 and (len(wrap(d, c['title'], tf, W - 200)) > tl or max(d.textlength(x, font=tf) for x in wrap(d, c['title'], tf, W - 200)) > W - 200): tf = SERIF(tf.size - 6, 600)   # also shrink a single word wider than the card
                 ty = pop(im, 96, 170, c['title'], tf, INDIGO, lt, per=0.12, maxw=W - 200, shadow=False)
                 wy = max(360, ty + 20)
                 d.line([100, wy - 6, 300, wy - 6], fill=GOLD_DEEP, width=3)

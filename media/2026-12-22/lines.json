@@ -1,0 +1,52 @@
+[
+ {
+  "element": "Yang Wood",
+  "type": "Pressure",
+  "line": "Tuesday feels tight for you. Leave ten minutes early and skip the rush."
+ },
+ {
+  "element": "Yin Wood",
+  "type": "Recognition",
+  "line": "Someone notices your patience today. Keep smiling through the queue."
+ },
+ {
+  "element": "Yang Fire",
+  "type": "Opportunity",
+  "line": "A small win is yours today. Grab the last box of tangyuan at the shop."
+ },
+ {
+  "element": "Yin Fire",
+  "type": "Steady-money",
+  "line": "Careful spending wins today. Make tangyuan at home; cheaper and more fun."
+ },
+ {
+  "element": "Yang Earth",
+  "type": "Joy",
+  "line": "Winter Solstice feels sweet for you. Eat your tangyuan slowly; seconds allowed."
+ },
+ {
+  "element": "Yin Earth",
+  "type": "Speak-up",
+  "line": "You have a lot to say today. Tell one family story over dinner, not five."
+ },
+ {
+  "element": "Yang Metal",
+  "type": "Friend",
+  "line": "Your crew gathers today. Split the tangyuan pot fairly, then argue about it."
+ },
+ {
+  "element": "Yin Metal",
+  "type": "Rival",
+  "line": "Someone grabs the same idea today. Laugh, then make yours better."
+ },
+ {
+  "element": "Yang Water",
+  "type": "Insight",
+  "line": "A smart thought comes today. Note it before the year-end rush buries it."
+ },
+ {
+  "element": "Yin Water",
+  "type": "Support",
+  "line": "Someone has your back today. Let them drive you home after dinner."
+ }
+]

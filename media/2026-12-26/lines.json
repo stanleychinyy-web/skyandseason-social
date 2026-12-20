@@ -1,0 +1,52 @@
+[
+ {
+  "element": "Yang Wood",
+  "type": "Friend",
+  "line": "Your crew is around today. Turn the leftovers into a group brunch."
+ },
+ {
+  "element": "Yin Wood",
+  "type": "Rival",
+  "line": "Someone wants the same sale item today. Let it go; the next one fits better."
+ },
+ {
+  "element": "Yang Fire",
+  "type": "Insight",
+  "line": "A bright idea comes today. Use it to finally sort the gift-wrap pile."
+ },
+ {
+  "element": "Yin Fire",
+  "type": "Support",
+  "line": "Someone takes care of you today. Say yes to the lazy-Saturday plan."
+ },
+ {
+  "element": "Yang Earth",
+  "type": "Pressure",
+  "line": "Saturday asks for effort. Clean up from Christmas first, nap after."
+ },
+ {
+  "element": "Yin Earth",
+  "type": "Recognition",
+  "line": "Your thoughtful gift gets a thank-you today. Reply with a selfie."
+ },
+ {
+  "element": "Yang Metal",
+  "type": "Opportunity",
+  "line": "Boxing Day deals call your name. Buy the one thing you actually need."
+ },
+ {
+  "element": "Yin Metal",
+  "type": "Steady-money",
+  "line": "Calm spending wins today. Return what doesn't fit before you buy more."
+ },
+ {
+  "element": "Yang Water",
+  "type": "Joy",
+  "line": "Saturday feels fun for you. Beach, kite or bubble tea. Why not all three?"
+ },
+ {
+  "element": "Yin Water",
+  "type": "Speak-up",
+  "line": "Your ideas want out today. Plan the New Year's Eve outing for the group."
+ }
+]

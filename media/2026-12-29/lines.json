@@ -1,0 +1,52 @@
+[
+ {
+  "element": "Yang Wood",
+  "type": "Speak-up",
+  "line": "Your voice carries today. Say what you want from 2027 out loud."
+ },
+ {
+  "element": "Yin Wood",
+  "type": "Joy",
+  "line": "Tuesday feels light for you. Plan a small treat for the last week."
+ },
+ {
+  "element": "Yang Fire",
+  "type": "Rival",
+  "line": "Someone wants the spotlight today. Let them shine; your turn is coming."
+ },
+ {
+  "element": "Yin Fire",
+  "type": "Friend",
+  "line": "Your people gather today. Write the group's 2027 wish list together."
+ },
+ {
+  "element": "Yang Earth",
+  "type": "Support",
+  "line": "Help comes your way today. Let someone else book the countdown spot."
+ },
+ {
+  "element": "Yin Earth",
+  "type": "Insight",
+  "line": "A clear idea arrives today. List three lessons from 2026."
+ },
+ {
+  "element": "Yang Metal",
+  "type": "Recognition",
+  "line": "Your effort gets noticed today. Year-end thanks are coming your way."
+ },
+ {
+  "element": "Yin Metal",
+  "type": "Pressure",
+  "line": "Tuesday feels tight for you. Close one loop before the year closes."
+ },
+ {
+  "element": "Yang Water",
+  "type": "Steady-money",
+  "line": "Steady money suits you today. Top up savings before the year rolls over."
+ },
+ {
+  "element": "Yin Water",
+  "type": "Opportunity",
+  "line": "A lucky chance shows up today. Reply fast to the year-end invite."
+ }
+]
