@@ -253,7 +253,8 @@
    "Rooster"
   ],
   "el": "Metal",
-  "used": false
+  "used": true,
+  "spec": "animal-rooster.json"
  },
  {
   "date": "2027-01-01",
@@ -268,7 +269,8 @@
    "Rat",
    "Dog"
   ],
-  "used": false
+  "used": true,
+  "spec": "animals-go-slow.json"
  },
  {
   "date": "2027-01-02",
@@ -282,7 +284,8 @@
    "Rabbit",
    "Pig"
   ],
-  "used": false
+  "used": true,
+  "spec": "animals-easy.json"
  },
  {
   "date": "2027-01-04",
@@ -292,7 +295,8 @@
   "hook": "A Fire year: which work does tradition favour?",
   "angle": "Fire = light, screens, energy, media, beauty, tech. Traditional association only; not financial advice.",
   "fig": "Yang Fire",
-  "used": false
+  "used": true,
+  "spec": "fire-industries.json"
  },
  {
   "date": "2027-01-06",

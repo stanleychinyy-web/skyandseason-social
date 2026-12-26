@@ -1,0 +1,52 @@
+[
+ {
+  "element": "Yang Wood",
+  "type": "Friend",
+  "line": "Your team clicks today. Split the new-year tasks and race to finish."
+ },
+ {
+  "element": "Yin Wood",
+  "type": "Rival",
+  "line": "Someone wants the same desk today. Let it go; the window seat is yours."
+ },
+ {
+  "element": "Yang Fire",
+  "type": "Insight",
+  "line": "A bright thought arrives today. Write it down before the meetings start."
+ },
+ {
+  "element": "Yin Fire",
+  "type": "Support",
+  "line": "Help turns up today. Say yes when someone shows you the shortcut."
+ },
+ {
+  "element": "Yang Earth",
+  "type": "Pressure",
+  "line": "Tuesday feels heavy for you. One task at a time; skip the multitasking."
+ },
+ {
+  "element": "Yin Earth",
+  "type": "Recognition",
+  "line": "Your steady work gets seen today. A small 'good job' is on its way."
+ },
+ {
+  "element": "Yang Metal",
+  "type": "Opportunity",
+  "line": "A new door opens today. Reply first to the offer in your inbox."
+ },
+ {
+  "element": "Yin Metal",
+  "type": "Steady-money",
+  "line": "Smart money suits you today. Set up the auto-transfer to savings."
+ },
+ {
+  "element": "Yang Water",
+  "type": "Joy",
+  "line": "Tuesday feels breezy for you. Take the long way home and enjoy it."
+ },
+ {
+  "element": "Yin Water",
+  "type": "Speak-up",
+  "line": "Your words land well today. Send the email you drafted last year."
+ }
+]
