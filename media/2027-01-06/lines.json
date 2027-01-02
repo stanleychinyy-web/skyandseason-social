@@ -1,0 +1,52 @@
+[
+ {
+  "element": "Yang Wood",
+  "type": "Rival",
+  "line": "Someone grabs the meeting room you booked. Take the pantry table; the coffee's closer."
+ },
+ {
+  "element": "Yin Wood",
+  "type": "Friend",
+  "line": "Your people get you today. Lunch with the colleague who laughs at your jokes."
+ },
+ {
+  "element": "Yang Fire",
+  "type": "Support",
+  "line": "Backup finds you today. Say yes when someone offers to proofread."
+ },
+ {
+  "element": "Yin Fire",
+  "type": "Insight",
+  "line": "A quiet idea clicks today. Jot it on your phone before the commute ends."
+ },
+ {
+  "element": "Yang Earth",
+  "type": "Recognition",
+  "line": "Your steady work gets noticed today. Keep the thank-you email; review time comes."
+ },
+ {
+  "element": "Yin Earth",
+  "type": "Pressure",
+  "line": "Midweek asks a lot of you. Say no to one extra task, kindly."
+ },
+ {
+  "element": "Yang Metal",
+  "type": "Steady-money",
+  "line": "Careful money suits you today. Check the bill before you tap the card."
+ },
+ {
+  "element": "Yin Metal",
+  "type": "Opportunity",
+  "line": "A lucky opening shows up today. Reply to the message that starts 'quick question'."
+ },
+ {
+  "element": "Yang Water",
+  "type": "Speak-up",
+  "line": "Your words land well today. Pitch the idea you sat on over the holidays."
+ },
+ {
+  "element": "Yin Water",
+  "type": "Joy",
+  "line": "Midweek feels light for you. Try the new hawker stall everyone queues for."
+ }
+]

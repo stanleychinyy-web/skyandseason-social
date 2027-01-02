@@ -306,7 +306,8 @@
   "hook": "Born on a Yin Metal day? 2027 is your pressure year.",
   "angle": "Ding brings Yin Metal the Pressure force. Strength + catch + one tip. Explain \"the element of the day you were born\".",
   "fig": "Yin Metal",
-  "used": false
+  "used": true,
+  "spec": "element-yin-metal.json"
  },
  {
   "date": "2027-01-08",
@@ -316,7 +317,8 @@
   "hook": "Born on a Yang Metal day? 2027 is your recognition year.",
   "angle": "Ding brings Yang Metal the Recognition force. Strength + catch + one tip. Explain \"the element of the day you were born\".",
   "fig": "Yang Metal",
-  "used": false
+  "used": true,
+  "spec": "element-yang-metal.json"
  },
  {
   "date": "2027-01-09",
@@ -326,7 +328,8 @@
   "hook": "Born on a Yin Water day? 2027 is your opportunity year.",
   "angle": "Ding brings Yin Water the Opportunity force. Strength + catch + one tip. Explain \"the element of the day you were born\".",
   "fig": "Yin Water",
-  "used": false
+  "used": true,
+  "spec": "element-yin-water.json"
  },
  {
   "date": "2027-01-11",
@@ -336,7 +339,8 @@
   "hook": "Born on a Yang Water day? 2027 is your steady money year.",
   "angle": "Ding brings Yang Water the Steady money (+ the Ding-Ren pairing) force. Strength + catch + one tip. Explain \"the element of the day you were born\".",
   "fig": "Yang Water",
-  "used": false
+  "used": true,
+  "spec": "element-yang-water.json"
  },
  {
   "date": "2027-01-13",

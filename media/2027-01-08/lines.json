@@ -1,0 +1,52 @@
+[
+ {
+  "element": "Yang Wood",
+  "type": "Speak-up",
+  "line": "Your words spark today. Plan Friday dinner and send the invite first."
+ },
+ {
+  "element": "Yin Wood",
+  "type": "Joy",
+  "line": "Friday feels fun for you. Leave on time and try the new dessert place."
+ },
+ {
+  "element": "Yang Fire",
+  "type": "Rival",
+  "line": "Someone eyes the same weekend slot today. Book early; be gracious after."
+ },
+ {
+  "element": "Yin Fire",
+  "type": "Friend",
+  "line": "Your people pull you in today. Say yes to the Friday makan session."
+ },
+ {
+  "element": "Yang Earth",
+  "type": "Support",
+  "line": "A kind hand helps today. Let a colleague take the last call of the week."
+ },
+ {
+  "element": "Yin Earth",
+  "type": "Insight",
+  "line": "A gentle idea lands today. Write down what worked in your first week back."
+ },
+ {
+  "element": "Yang Metal",
+  "type": "Recognition",
+  "line": "Your effort gets seen today. A boss's nod beats any bonus. Almost."
+ },
+ {
+  "element": "Yin Metal",
+  "type": "Pressure",
+  "line": "Friday squeezes you a little. Wrap up one task, then switch off properly."
+ },
+ {
+  "element": "Yang Water",
+  "type": "Steady-money",
+  "line": "Calm spending suits you today. Split the dinner bill in the app right away."
+ },
+ {
+  "element": "Yin Water",
+  "type": "Opportunity",
+  "line": "A nice surprise pops up today. Say yes to the last-minute weekend plan."
+ }
+]

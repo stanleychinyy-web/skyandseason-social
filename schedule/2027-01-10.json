@@ -1,0 +1,19 @@
+{
+  "date": "2027-01-10",
+  "status": "pending",
+  "stories": [
+    "media/2027-01-10/story1.jpg",
+    "media/2027-01-10/story2.jpg",
+    "media/2027-01-10/story3.jpg",
+    "media/2027-01-10/story4.jpg",
+    "media/2027-01-10/story-lines1.jpg",
+    "media/2027-01-10/story-lines2.jpg"
+  ],
+  "morning": {
+    "type": "reel",
+    "video": "media/2027-01-10/reel.mp4",
+    "cover": "media/2027-01-10/cover.jpg",
+    "caption": "Born in a Goat year? Today is an Ox day, so go gently. Drop your animal below 👇\n\nEvery day has an animal, and it meets the animal of the year you were born. Ox and Goat sit opposite, so today asks Goat people for patience; the Horse feels a little friction; Rat, Snake and Rooster team up with the Ox and have an easy day, and Ox people are on home turf. Born in January or early February? Use the animal before yours.\n\nYour animal is your Season. Your element is your Sky. Find both free at the link in bio.\n\nWhich group are you in today? Comment your animal.\n\n#skyandseason #innerconstellation #chinesezodiac #chineseastrology #zodiac #yearofthegoat #yearoftheox #lunarcalendar #selfdiscovery #fengshui",
+    "series": "season-today"
+  }
+}

@@ -1,0 +1,52 @@
+[
+ {
+  "element": "Yang Wood",
+  "type": "Recognition",
+  "line": "Your effort is seen today. Take the credit; you earned it."
+ },
+ {
+  "element": "Yin Wood",
+  "type": "Pressure",
+  "line": "Tuesday tightens up for you. Start early; leave the extras for Thursday."
+ },
+ {
+  "element": "Yang Fire",
+  "type": "Steady-money",
+  "line": "Sensible money suits you today. Review the auto-payments on your card."
+ },
+ {
+  "element": "Yin Fire",
+  "type": "Opportunity",
+  "line": "A lucky door opens today. Message the person you met last week."
+ },
+ {
+  "element": "Yang Earth",
+  "type": "Speak-up",
+  "line": "Your words carry weight today. Give honest feedback, gently."
+ },
+ {
+  "element": "Yin Earth",
+  "type": "Joy",
+  "line": "Tuesday feels sweet for you. Treat yourself to the good coffee."
+ },
+ {
+  "element": "Yang Metal",
+  "type": "Rival",
+  "line": "Someone wants the same credit today. Share it; people remember grace."
+ },
+ {
+  "element": "Yin Metal",
+  "type": "Friend",
+  "line": "Your kind of people are near today. Lunch together; gossip optional."
+ },
+ {
+  "element": "Yang Water",
+  "type": "Support",
+  "line": "Backup arrives today. Ask for help with the spreadsheet; it's faster."
+ },
+ {
+  "element": "Yin Water",
+  "type": "Insight",
+  "line": "A gentle insight lands today. Rewrite the to-do list, shorter."
+ }
+]
